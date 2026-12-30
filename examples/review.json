@@ -1,0 +1,21 @@
+{
+  "reviewer": "intake",
+  "required": ["parcel17.width", "parcel17.seal", "parcel17.first_beep", "parcel17.mass"],
+  "sources": [
+    {"id": "packing-slip", "kind": "document"},
+    {"id": "slip-crop", "kind": "image", "same_as": "packing-slip"},
+    {"id": "inspection", "kind": "table"},
+    {"id": "notes", "kind": "text"},
+    {"id": "camera", "kind": "video"},
+    {"id": "recorder", "kind": "audio", "offset_s": 2.5}
+  ],
+  "claims": [
+    {"key": "parcel17.width", "value": 20, "unit": "cm", "source": "packing-slip", "locator": "page 2, width", "basis": "observed"},
+    {"key": "parcel17.width", "value": 20, "unit": "cm", "source": "slip-crop", "locator": "center label", "basis": "observed"},
+    {"key": "parcel17.width", "value": 201, "unit": "mm", "tolerance": 1, "source": "inspection", "locator": "Intake!D17", "basis": "observed"},
+    {"key": "parcel17.seal", "value": "intact", "source": "notes", "locator": "line 8", "basis": "observed"},
+    {"key": "parcel17.seal", "value": "broken", "source": "inspection", "locator": "Intake!F17", "basis": "observed"},
+    {"key": "parcel17.first_beep", "value": true, "source": "camera", "locator": "soundtrack, first beep", "basis": "observed", "at_s": 12.52, "time_tolerance_s": 0.03},
+    {"key": "parcel17.first_beep", "value": true, "source": "recorder", "locator": "left channel, first beep", "basis": "observed", "at_s": 10}
+  ]
+}

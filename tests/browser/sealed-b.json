@@ -1,0 +1,354 @@
+[
+  {
+    "request": "We need 30 folding chairs for Saturday. Would you take the $80 lot with pickup across town or the $105 lot brought to our door if the van costs $32?",
+    "expected": "decisions"
+  },
+  {
+    "request": "Can you write a friendly note to the hall asking whether we can leave 30 folded chairs there overnight on Saturday?",
+    "expected": "communication"
+  },
+  {
+    "request": "Give me a cheerful two-line announcement for the community garden saying the seed swap now starts at noon.",
+    "expected": "communication"
+  },
+  {
+    "request": "The garden newsletter lists the seed swap at ten and the gate sign says noon. Which time can we substantiate from the dated notices?",
+    "expected": "evidence"
+  },
+  {
+    "request": "Our pottery studio advertises that every class sold out in May. Does the attendance register actually support that wording?",
+    "expected": "evidence"
+  },
+  {
+    "request": "In May we filled 11, 9, 12 and 8 seats in four pottery classes with room for 12 each. What percentage of capacity did we fill overall?",
+    "expected": "analysis"
+  },
+  {
+    "request": "The café used 24 kilos of beans in six days at 16 grams per cup. How many cups a day does that represent on average?",
+    "expected": "analysis"
+  },
+  {
+    "request": "Make a print-ready A5 counter card in PDF format for the café featuring our house beans and a large illustration of a cup.",
+    "expected": "delivery"
+  },
+  {
+    "request": "Please turn our book club calendar into a single landscape PNG I can put on the library notice screen.",
+    "expected": "delivery"
+  },
+  {
+    "request": "Our book club calendar loses the last day of each month. Can you correct the date range loop in the attached script?",
+    "expected": "engineering"
+  },
+  {
+    "request": "Add a field to our shop checkout so buyers can specify a gift wrapping color, and carry it through to the order record.",
+    "expected": "engineering"
+  },
+  {
+    "request": "We're introducing colored gift wrapping across three shops. Map out who needs to do what before the tills switch over and who handles orders already in progress.",
+    "expected": "coordination"
+  },
+  {
+    "request": "Help our museum staff divide up the work of introducing handheld ticket scanners, including the handoff between reception and the evening crew.",
+    "expected": "coordination"
+  },
+  {
+    "request": "How could we tell fairly whether handheld ticket scanners actually get museum visitors through the entrance faster than the old desk units?",
+    "expected": "experiments"
+  },
+  {
+    "request": "Our thumbnail generator looks twice as fast after the rewrite. Set up a head-to-head trial that would tell us whether that speedup holds for large albums.",
+    "expected": "experiments"
+  },
+  {
+    "request": "Build a reusable suite that catches missing, duplicated or misoriented thumbnails whenever we update the generator.",
+    "expected": "verification"
+  },
+  {
+    "request": "I need automated checks for moving our recipe collection into a new database so we can spot any lost ingredient quantities or broken links.",
+    "expected": "verification"
+  },
+  {
+    "request": "From our earlier conversations about moving the recipe collection, remind me which fields we agreed to keep and what we left open.",
+    "expected": "continuity"
+  },
+  {
+    "request": "Look back at my comments on the last few dance recital recordings. Which editing preferences have I kept and which ones did I change?",
+    "expected": "continuity"
+  },
+  {
+    "request": "Cut the dance recital footage into a 30-second preview with a smooth fade to silence at the end.",
+    "expected": "production"
+  },
+  {
+    "request": "Build a playable mockup of a station locker screen where I can select a size, go back and start again.",
+    "expected": "production"
+  },
+  {
+    "request": "My suitcase fits the medium and large station lockers. Which should I rent for five hours if medium costs $3 an hour and large is $13 for the day?",
+    "expected": "decisions"
+  },
+  {
+    "request": "I have a free afternoon at the coast and can fit in either the cliff walk or the harbor tour. Which would you pick for someone who loves quiet birdwatching?",
+    "expected": "decisions"
+  },
+  {
+    "request": "The harbor tour brochure says puffins nest here year-round. Can you check that claim against the local bird survey and point me to the relevant passages?",
+    "expected": "evidence"
+  },
+  {
+    "request": "Write a short explanation of rollover credits for someone buying their first pack of piano lessons.",
+    "expected": "communication"
+  },
+  {
+    "request": "I started with two rollover credits, bought eight piano lessons and used seven before one unused credit expired. What's my remaining balance?",
+    "expected": "analysis"
+  },
+  {
+    "request": "The makers' fair website calls the venue fully accessible. What parts of that statement can we back up from the venue inspection notes?",
+    "expected": "evidence"
+  },
+  {
+    "request": "Create a downloadable floor plan of the makers' fair as a high-resolution PDF with accessible entrances marked in blue.",
+    "expected": "delivery"
+  },
+  {
+    "request": "Our bike hire app counted 260 rides on Monday, including 14 duplicate records and 8 distinct cancellations. How many genuine completed rides remain?",
+    "expected": "analysis"
+  },
+  {
+    "request": "Patch the bike hire app's import routine so that importing Monday's rides a second time doesn't create duplicate records.",
+    "expected": "engineering"
+  },
+  {
+    "request": "I'd like a polished, printable seating chart for the choir dinner. Please lay out the attached names by table and return a PDF.",
+    "expected": "delivery"
+  },
+  {
+    "request": "The choir dinner seating is changing on the day. Work out who updates the list, who briefs the ushers and how late changes reach the kitchen.",
+    "expected": "coordination"
+  },
+  {
+    "request": "Can you implement a cache for our public catalog search that clears whenever a listing changes?",
+    "expected": "engineering"
+  },
+  {
+    "request": "Show me how to measure the benefit of caching our public catalog searches without giving the cached version an easier mix of queries.",
+    "expected": "experiments"
+  },
+  {
+    "request": "Our library is switching to new borrower cards. Give the branch leads a handover plan covering the last shift on the old system and the first on the new one.",
+    "expected": "coordination"
+  },
+  {
+    "request": "Write repeatable acceptance checks for the library card conversion that catch loans attached to the wrong borrower even when the totals agree.",
+    "expected": "verification"
+  },
+  {
+    "request": "How would you isolate the effect of a shorter sign-up form on the number of people who finish joining our walking club?",
+    "expected": "experiments"
+  },
+  {
+    "request": "We've gone back and forth on the walking club sign-up form. Pull together the changes we already agreed on and the questions still with the committee.",
+    "expected": "continuity"
+  },
+  {
+    "request": "Give me a state transition table for the laundromat display that we can use to check every allowed sequence of start, pause and resume.",
+    "expected": "verification"
+  },
+  {
+    "request": "Make an interactive demo of the laundromat display so I can try pausing a wash and see the countdown resume.",
+    "expected": "production"
+  },
+  {
+    "request": "Have I ever settled on a preferred departure time for our annual camping trip? Check what I said in earlier chats and flag any later change.",
+    "expected": "continuity"
+  },
+  {
+    "request": "We must reach camp by four, and the drive takes three hours plus a half-hour lunch. When should we leave if we want an hour to spare?",
+    "expected": "decisions"
+  },
+  {
+    "request": "Record a warm, unhurried spoken welcome for our neighborhood history walk using the attached script and return it as a WAV.",
+    "expected": "production"
+  },
+  {
+    "request": "Draft a warm opening paragraph for the volunteer leading our neighborhood history walk to read aloud.",
+    "expected": "communication"
+  },
+  {
+    "request": "Would you book the $180 rehearsal room downtown or the $130 room in the suburbs for six musicians who each pay an extra $10 to travel out there?",
+    "expected": "decisions"
+  },
+  {
+    "request": "Split a $180 rehearsal room bill among six musicians in proportion to time used. Four stayed for two hours and the other two stayed for just one.",
+    "expected": "analysis"
+  },
+  {
+    "request": "Give me five playful headline ideas for a poster advertising the village kite festival.",
+    "expected": "communication"
+  },
+  {
+    "request": "Design the village kite festival poster as a finished A3 PDF with a sweeping tail of bright paper bows down the left edge.",
+    "expected": "delivery"
+  },
+  {
+    "request": "A customer says the parcel tracker showed their box reached the depot. From the attached scan history, what's the last location we can actually confirm?",
+    "expected": "evidence"
+  },
+  {
+    "request": "Fix the parcel tracker so a delayed scan from an earlier stop can no longer overwrite the latest location.",
+    "expected": "engineering"
+  },
+  {
+    "request": "For the school uniform exchange we received 72 shirts and 45 skirts. After handing out 56 shirts and 29 skirts, what fraction of each item is left?",
+    "expected": "analysis"
+  },
+  {
+    "request": "Organize the volunteer shifts for the school uniform exchange, making it clear who takes over sorting when the morning team leaves and where unclaimed items go.",
+    "expected": "coordination"
+  },
+  {
+    "request": "Export the mountain panorama as two matching desktop wallpapers, one at 1920 by 1080 and one at 2560 by 1440.",
+    "expected": "delivery"
+  },
+  {
+    "request": "I'd like to know if our new panorama stitcher uses less memory than the previous release. Design a controlled comparison using the same mountain photos.",
+    "expected": "experiments"
+  },
+  {
+    "request": "Please correct the logic in our bakery order form that lets customers select pickup on days we're closed.",
+    "expected": "engineering"
+  },
+  {
+    "request": "Write a reusable set of automated cases for the bakery pickup calendar covering weekly closures, holiday exceptions and the first day back.",
+    "expected": "verification"
+  },
+  {
+    "request": "We're handing the monthly newsletter over to a new editor. Lay out the responsibilities, sign-offs and backup arrangements for the first issue.",
+    "expected": "coordination"
+  },
+  {
+    "request": "Review our past discussions about the newsletter handover and recover who already accepted each role and which appointments still need confirmation.",
+    "expected": "continuity"
+  },
+  {
+    "request": "How can I find out whether visitors learn the gallery layout faster from a narrated tour or a silent walkthrough while keeping the route and duration the same?",
+    "expected": "experiments"
+  },
+  {
+    "request": "Produce a silent 20-second walkthrough of the gallery using the supplied clips, lingering at each doorway long enough to see where it leads.",
+    "expected": "production"
+  },
+  {
+    "request": "Write an executable regression suite for the meeting room booking rules that would catch even a one-minute overlap.",
+    "expected": "verification"
+  },
+  {
+    "request": "Our workshop runs from nine until noon with setup starting at eight thirty. Which meeting room should I reserve if Oak is available from nine and Elm from eight?",
+    "expected": "decisions"
+  },
+  {
+    "request": "From my previous feedback on the language course, summarize the teaching style I've consistently asked for and any exceptions I made for beginners.",
+    "expected": "continuity"
+  },
+  {
+    "request": "Teach a beginner the difference between 'borrow' and 'lend' using two everyday examples and a short practice question.",
+    "expected": "communication"
+  },
+  {
+    "request": "Assemble the footage of our beach cleanup into a short before-and-after film that ends on the same stretch of sand where it opens.",
+    "expected": "production"
+  },
+  {
+    "request": "Two reports give different amounts of litter collected during our beach cleanup. Trace each figure to its original weigh-in sheet and explain which one covers the whole beach.",
+    "expected": "evidence"
+  },
+  {
+    "request": "We're hosting a board game night for twelve beginners with just an hour to play. Should we run three tables of four or two tables of six if each turn takes two minutes and we want six rounds?",
+    "expected": "decisions"
+  },
+  {
+    "request": "Lay out twelve numbered place cards for board game night on a printable sheet with cut lines and send me the PDF.",
+    "expected": "delivery"
+  },
+  {
+    "request": "Write a calm reply to a subscriber who received the same magazine renewal reminder twice.",
+    "expected": "communication"
+  },
+  {
+    "request": "Change the magazine renewal job so retrying a partially finished batch doesn't send a second reminder to anyone already contacted.",
+    "expected": "engineering"
+  },
+  {
+    "request": "The orchard manager believes the farm stand received all the apple crates. Where does the signed paperwork stop confirming their movement?",
+    "expected": "evidence"
+  },
+  {
+    "request": "Set out how the picking crew, driver and farm stand staff should hand off apple crates and who handles a missing crate at closing time.",
+    "expected": "coordination"
+  },
+  {
+    "request": "We processed 1,800 invoices in 45 minutes with three equally busy machines. What's the average hourly throughput per machine?",
+    "expected": "analysis"
+  },
+  {
+    "request": "Our vendor says the new invoice reader doubles throughput. How should we benchmark both readers while accounting for unreadable pages and retries?",
+    "expected": "experiments"
+  },
+  {
+    "request": "Make a fillable PDF of the youth orchestra instrument loan form with enough room for long instrument descriptions.",
+    "expected": "delivery"
+  },
+  {
+    "request": "Create a repeatable check for the orchestra loan form that proves every field survives saving and reopening, including descriptions with accented characters.",
+    "expected": "verification"
+  },
+  {
+    "request": "Update the photo archive importer to preserve original capture dates when the camera includes a time zone offset.",
+    "expected": "engineering"
+  },
+  {
+    "request": "Go through the separate reviewers' notes on the photo archive importer and merge their findings by issue, keeping disagreements and outstanding owners visible.",
+    "expected": "continuity"
+  },
+  {
+    "request": "We have a presenter, a camera operator and two volunteers for the craft demonstration. Assign duties for setup, each handoff and cleanup, including cover for breaks.",
+    "expected": "coordination"
+  },
+  {
+    "request": "Edit our craft demonstration into a vertical tutorial with close-ups of the tricky folds and captions timed to each step.",
+    "expected": "production"
+  },
+  {
+    "request": "Plan a fair taste trial to see whether our guests can distinguish cold brew steeped for twelve hours from a batch steeped for eighteen.",
+    "expected": "experiments"
+  },
+  {
+    "request": "I want cold brew ready for brunch at ten tomorrow. Work backward to give me start and strain times for a twelve-hour steep followed by two hours of chilling.",
+    "expected": "decisions"
+  },
+  {
+    "request": "Give me repeatable pass or fail cases for the concert waiting list, including a cancellation when two people joined at exactly the same time.",
+    "expected": "verification"
+  },
+  {
+    "request": "Explain in plain English to concertgoers how our waiting list works when a ticket becomes available and the first person has an hour to respond.",
+    "expected": "communication"
+  },
+  {
+    "request": "Look through our earlier chats about the local railway exhibition and remind me which opening year we agreed to print and why we changed it.",
+    "expected": "continuity"
+  },
+  {
+    "request": "The railway exhibition plaque gives 1892 as the opening year, but a newspaper clipping says 1893. Compare the original accounts and establish what opened in each year.",
+    "expected": "evidence"
+  },
+  {
+    "request": "Turn the rain recordings from my balcony into a seamless one-minute audio loop with the loud chair scrape removed.",
+    "expected": "production"
+  },
+  {
+    "request": "My balcony rain gauge collected 9, 14 and 7 millimeters over three days. How many liters of rain fell on the six-square-meter balcony in total?",
+    "expected": "analysis"
+  }
+]

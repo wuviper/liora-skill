@@ -1,0 +1,7 @@
+interface:
+  display_name: "Liora"
+  short_description: "Check sources and turn mixed inputs into usable results"
+  default_prompt: "Use $liora to review the available inputs, complete my request in English and verify the result."
+  brand_color: "#00655C"
+  icon_small: "./assets/liora-icon.png"
+  icon_large: "./assets/liora-icon.png"

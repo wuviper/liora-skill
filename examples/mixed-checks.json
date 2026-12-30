@@ -1,0 +1,10 @@
+[
+  {"file":"sign.txt","kind":"text","rules":{"lines":1,"max_width":42,"contains":["Gallery"]}},
+  {"file":"visits.csv","kind":"csv","rules":{"header":["day","guests"],"unique":["day"],"rows":2}},
+  {"file":"status.json","kind":"json","rules":{"keys":["day","open"],"one_line":true}},
+  {"file":"poster.png","kind":"image","rules":{"width":750,"height":510}},
+  {"file":"markers.wav","kind":"audio","rules":{"channels":1,"sample_rate":8000,"duration":2}},
+  {"file":"poster.pdf","kind":"document","rules":{"pages":1}},
+  {"file":"clip.webm","kind":"video","rules":{"width":160,"height":90,"duration":2,"tolerance":0.05,"require_audio":true}},
+  {"file":"visits.csv","kind":"table","rules":{"rows":3}}
+]

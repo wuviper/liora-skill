@@ -1,0 +1,29 @@
+{
+  "reviewer": "Studio table reviewer",
+  "sources": [
+    {
+      "id": "S2",
+      "kind": "table"
+    }
+  ],
+  "required": [
+    "start_local",
+    "capacity_seats"
+  ],
+  "claims": [
+    {
+      "key": "start_local",
+      "value": "19:00",
+      "basis": "observed",
+      "source": "S2",
+      "locator": "schedule.csv (single table), row 2 (event=Open studio, day=2026-05-09, room=B), D2 start_local (local HH:MM, 24-hour)"
+    },
+    {
+      "key": "capacity_seats",
+      "value": 36,
+      "basis": "observed",
+      "source": "S2",
+      "locator": "schedule.csv (single table), row 2 (event=Open studio, day=2026-05-09, room=B), E2 capacity_seats (seats)"
+    }
+  ]
+}

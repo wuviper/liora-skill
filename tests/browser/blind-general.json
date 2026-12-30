@@ -1,0 +1,578 @@
+[
+  {
+    "request": "The build broke after we moved the header directory. Repair the include paths in the build rules.",
+    "expected": "engineering"
+  },
+  {
+    "request": "Create a preflight checklist for confirming the replacement ticket scanners reject expired passes.",
+    "expected": "verification"
+  },
+  {
+    "request": "The chair corrected the attendance record twice. Fold those changes into the running account without losing the original motions.",
+    "expected": "continuity"
+  },
+  {
+    "request": "Turn these photos into a contact sheet that fits on one landscape page.",
+    "expected": "delivery"
+  },
+  {
+    "request": "Design a release gate that catches a broken password reset link before the next deployment.",
+    "expected": "verification"
+  },
+  {
+    "request": "Prepare the invitation artwork in two sizes for print, with bleed around all four edges.",
+    "expected": "delivery"
+  },
+  {
+    "request": "Remind me what we ruled out in the last round of venue discussions and why.",
+    "expected": "continuity"
+  },
+  {
+    "request": "Break down returns per hundred orders by sales channel, including channels with zero returns.",
+    "expected": "analysis"
+  },
+  {
+    "request": "All right then.",
+    "expected": "none"
+  },
+  {
+    "request": "I need primary sources on how voting rights in the cooperative changed after the merger.",
+    "expected": "evidence"
+  },
+  {
+    "request": "Make a short stop-motion sequence showing a clay pot growing from a lump into a vase.",
+    "expected": "production"
+  },
+  {
+    "request": "Build a responsibility matrix for our neighborhood tree planting day.",
+    "expected": "coordination"
+  },
+  {
+    "request": "I need to get the cake, flowers and ice home before guests arrive at four. Put my errands in order around the shop hours below.",
+    "expected": "decisions"
+  },
+  {
+    "request": "Did the council actually vote to close the pool, or was that just a proposal? Find the relevant minutes.",
+    "expected": "evidence"
+  },
+  {
+    "request": "Which promises from our first planning call did the later emails actually supersede?",
+    "expected": "continuity"
+  },
+  {
+    "request": "Set up a blind tasting to see which roast regular customers prefer. Account for serving order.",
+    "expected": "experiments"
+  },
+  {
+    "request": "When did the regional archive start accepting digital donations? Cite the announcement.",
+    "expected": "evidence"
+  },
+  {
+    "request": "Would you patch this roof for another winter or replace it now given these bids and the warranty exclusions?",
+    "expected": "decisions"
+  },
+  {
+    "request": "Add cancellation support to this background job and make sure it releases its lock on exit.",
+    "expected": "engineering"
+  },
+  {
+    "request": "How would you explain why the moon seems to follow the car to a curious six-year-old?",
+    "expected": "communication"
+  },
+  {
+    "request": "Is there any published fieldwork showing that green roofs help ground-nesting birds? Include contrary findings.",
+    "expected": "evidence"
+  },
+  {
+    "request": "Would a shorter welcome tour help visitors remember more? Outline how to assign groups and measure recall.",
+    "expected": "experiments"
+  },
+  {
+    "request": "Find me the least risky connection out of these trains. Missing the last ferry would mean staying overnight.",
+    "expected": "decisions"
+  },
+  {
+    "request": "Hmm.",
+    "expected": "none"
+  },
+  {
+    "request": "Teach me the difference between a chord and an arc using a dinner plate as the example.",
+    "expected": "communication"
+  },
+  {
+    "request": "How should we run the new queue system alongside the old one to estimate its effect on waiting times during rush hour?",
+    "expected": "experiments"
+  },
+  {
+    "request": "Track this quotation back to the earliest printed copy you can locate.",
+    "expected": "evidence"
+  },
+  {
+    "request": "Lay out a controlled study of whether background noise affects map reading, including what to do with unfinished attempts.",
+    "expected": "experiments"
+  },
+  {
+    "request": "Put together boundary cases for a lift controller simulator with the expected state after every input.",
+    "expected": "verification"
+  },
+  {
+    "request": "Read the last three committee minutes and tell me which parts of the garden proposal are still settled.",
+    "expected": "continuity"
+  },
+  {
+    "request": "Package these forms into one searchable PDF with a bookmark for each section.",
+    "expected": "delivery"
+  },
+  {
+    "request": "Record a warm spoken introduction from this script and leave two seconds of silence at the end.",
+    "expected": "production"
+  },
+  {
+    "request": "Prove the restored archive matches the source even when two folders have the same name.",
+    "expected": "verification"
+  },
+  {
+    "request": "Help me choose between renting a garden plot nearby and taking a free one two bus rides away.",
+    "expected": "decisions"
+  },
+  {
+    "request": "Set up a volunteer relay for tracking lost pets from the first call through reunion, with a clear owner at each step.",
+    "expected": "coordination"
+  },
+  {
+    "request": "Turn the parking rules below into a friendly note for visiting musicians.",
+    "expected": "communication"
+  },
+  {
+    "request": "Write a small command-line utility that renames scans by capture time without overwriting duplicates.",
+    "expected": "engineering"
+  },
+  {
+    "request": "Nice one.",
+    "expected": "none"
+  },
+  {
+    "request": "Make this apology sound sincere without promising a refund.",
+    "expected": "communication"
+  },
+  {
+    "request": "Look up whether the museum still allows sketching in the textile galleries on Sundays.",
+    "expected": "evidence"
+  },
+  {
+    "request": "Clean the hum out of this interview recording and even out the volume between speakers.",
+    "expected": "production"
+  },
+  {
+    "request": "Write assertions for the rounding routine that would catch a one-cent error in either direction.",
+    "expected": "verification"
+  },
+  {
+    "request": "Map out who does what between the food pantry receiving a donation and a family picking it up.",
+    "expected": "coordination"
+  },
+  {
+    "request": "How many distinct parcels appear in both permit registers after you strip the leading zeros?",
+    "expected": "analysis"
+  },
+  {
+    "request": "Add a slow zoom to this opening shot and dissolve into the second take on the bell.",
+    "expected": "production"
+  },
+  {
+    "request": "Where did we leave off with the catalog cleanup last week? Separate finished work from things we only discussed.",
+    "expected": "continuity"
+  },
+  {
+    "request": "Give me regression cases for the booking form, especially dates that straddle midnight.",
+    "expected": "verification"
+  },
+  {
+    "request": "Stitch the field recordings into a minute of continuous forest ambience with gentle crossfades.",
+    "expected": "production"
+  },
+  {
+    "request": "Thanks a bunch.",
+    "expected": "none"
+  },
+  {
+    "request": "Typeset the attached poems into a folded booklet with the pages in printer order.",
+    "expected": "delivery"
+  },
+  {
+    "request": "Create an editable slide deck from these six diagrams, one per slide with matching margins.",
+    "expected": "delivery"
+  },
+  {
+    "request": "Sounds good.",
+    "expected": "none"
+  },
+  {
+    "request": "Check the claim that compostable cups break down in a backyard heap against independent studies.",
+    "expected": "evidence"
+  },
+  {
+    "request": "A flyer says more people bike to work here than anywhere else in the country. Does the latest census support that?",
+    "expected": "evidence"
+  },
+  {
+    "request": "Split the journal launch into workstreams for editors, illustrators and printers with explicit approval gates.",
+    "expected": "coordination"
+  },
+  {
+    "request": "Have two separate readers assess the same essay in isolation, then surface their disagreements by paragraph.",
+    "expected": "continuity"
+  },
+  {
+    "request": "Should the library renew the annual copier lease or switch to paying per page? Tell me when your pick would change.",
+    "expected": "decisions"
+  },
+  {
+    "request": "Back out the tax from this receipt and show where the penny difference comes from.",
+    "expected": "analysis"
+  },
+  {
+    "request": "Organize the move from our temporary workshop back into the main hall. Identify which trades must finish before others can start.",
+    "expected": "coordination"
+  },
+  {
+    "request": "Implement a streaming reader for these tab-separated records that respects quoted newlines.",
+    "expected": "engineering"
+  },
+  {
+    "request": "Reconstruct how our policy on overnight guests evolved across these dated drafts. Which exceptions survived?",
+    "expected": "continuity"
+  },
+  {
+    "request": "The gallery crew and the lighting crew both need the same room. Lay out the dependencies and signoffs for opening night.",
+    "expected": "coordination"
+  },
+  {
+    "request": "Build a clickable exhibit where visitors turn over a fossil and tap hotspots to reveal facts.",
+    "expected": "production"
+  },
+  {
+    "request": "See you later.",
+    "expected": "none"
+  },
+  {
+    "request": "Which of these fellowships would suit someone who needs a predictable start date and cannot relocate?",
+    "expected": "decisions"
+  },
+  {
+    "request": "Put this passage into everyday French and preserve the joke if you can.",
+    "expected": "communication"
+  },
+  {
+    "request": "Give our relief coordinator a takeover checklist for running the shelter while the site lead is away.",
+    "expected": "coordination"
+  },
+  {
+    "request": "Fit these five interviews into tomorrow morning with a breather between candidates.",
+    "expected": "decisions"
+  },
+  {
+    "request": "Pick up the thread from my earlier sessions on the furnace replacement and remind me what is still unresolved.",
+    "expected": "continuity"
+  },
+  {
+    "request": "What fraction of these library cards were used in every quarter? Count replacements only once.",
+    "expected": "analysis"
+  },
+  {
+    "request": "Help me tell my manager the deadline slipped because the parts arrived late. Keep it calm and take responsibility for the missed update.",
+    "expected": "communication"
+  },
+  {
+    "request": "Can you substantiate the story that this bridge was built entirely by volunteers?",
+    "expected": "evidence"
+  },
+  {
+    "request": "Rewrite these instructions for volunteers who are still learning English. One action per sentence, please.",
+    "expected": "communication"
+  },
+  {
+    "request": "Is the cheaper catering quote still the one to go with once we allow for late cancellations?",
+    "expected": "decisions"
+  },
+  {
+    "request": "Refactor this recursive tree walker to handle deeply nested folders without exhausting the stack.",
+    "expected": "engineering"
+  },
+  {
+    "request": "How are things?",
+    "expected": "none"
+  },
+  {
+    "request": "How could we tell whether a second reminder gets more books back on time without mixing up the effect of holidays?",
+    "expected": "experiments"
+  },
+  {
+    "request": "Debug the stray blank page our report generator emits after an exact multiple of fifty rows.",
+    "expected": "engineering"
+  },
+  {
+    "request": "Export the seating chart as a high-resolution image sized for a 16 by 9 display.",
+    "expected": "delivery"
+  },
+  {
+    "request": "Give me a sampling protocol for judging two air filters under equivalent dust loads.",
+    "expected": "experiments"
+  },
+  {
+    "request": "Give me a downloadable blank attendance workbook with frozen headings and a tab for each term.",
+    "expected": "delivery"
+  },
+  {
+    "request": "Give us a rollout plan for the new purchasing process across three offices. Include who can unblock each stage.",
+    "expected": "coordination"
+  },
+  {
+    "request": "Build a reusable acceptance suite for the calculator with independently worked answers.",
+    "expected": "verification"
+  },
+  {
+    "request": "Plan the town hall renovation from tender to reopening and mark the points where the board must get involved.",
+    "expected": "coordination"
+  },
+  {
+    "request": "Group the meter readings by building and give me monthly consumption in kilowatt-hours.",
+    "expected": "analysis"
+  },
+  {
+    "request": "I want to measure whether standing desks change proofreading speed. Keep task difficulty from skewing the result.",
+    "expected": "experiments"
+  },
+  {
+    "request": "Design a trial of two seed mixes across plots with uneven shade.",
+    "expected": "experiments"
+  },
+  {
+    "request": "Our kiln only fits two shelves. Work out when to fire each batch so the mugs are cool by market day.",
+    "expected": "decisions"
+  },
+  {
+    "request": "Merge the two independent readers’ comments by chapter and flag spots only one reader covered.",
+    "expected": "continuity"
+  },
+  {
+    "request": "I need a repeatable way to validate each nightly export, including a corrupt sample that should fail.",
+    "expected": "verification"
+  },
+  {
+    "request": "Our checkout button fires twice on a slow connection. Trace the event handlers and correct the cause.",
+    "expected": "engineering"
+  },
+  {
+    "request": "I want a working kiosk demo where a visitor picks a language, explores a map and returns home after inactivity.",
+    "expected": "production"
+  },
+  {
+    "request": "Prepare a dry run for switching storage volumes with explicit rollback criteria and checksums.",
+    "expected": "verification"
+  },
+  {
+    "request": "Why does this query drop customers with no invoices? Give me the corrected SQL.",
+    "expected": "engineering"
+  },
+  {
+    "request": "I keep getting two different totals for the food drive. Reconcile the crate counts against the weigh slips and isolate the gap.",
+    "expected": "analysis"
+  },
+  {
+    "request": "Pick a date for the street picnic that leaves us a backup weekend before school starts.",
+    "expected": "decisions"
+  },
+  {
+    "request": "Trim this grant abstract to 90 words while keeping both place names.",
+    "expected": "communication"
+  },
+  {
+    "request": "Find the race in this queue implementation and fix the double dequeue.",
+    "expected": "engineering"
+  },
+  {
+    "request": "Sync these captions to the spoken lines and burn them into the clip.",
+    "expected": "production"
+  },
+  {
+    "request": "Good night!",
+    "expected": "none"
+  },
+  {
+    "request": "We have room for one more workshop at the festival. Rank the proposals against our access and budget limits and break any ties.",
+    "expected": "decisions"
+  },
+  {
+    "request": "Give me three punchier opening lines for a talk about soil erosion.",
+    "expected": "communication"
+  },
+  {
+    "request": "Cut the rehearsal footage down to a 40-second teaser and fade out on the empty stage.",
+    "expected": "production"
+  },
+  {
+    "request": "Which bus pass should I buy if I commute three days most weeks and sometimes work weekends?",
+    "expected": "decisions"
+  },
+  {
+    "request": "From these timestamps, how much time did the machine spend idle between shifts? Ignore planned shutdowns.",
+    "expected": "analysis"
+  },
+  {
+    "request": "Use the attached lap splits to find the median pace per kilometre for each runner.",
+    "expected": "analysis"
+  },
+  {
+    "request": "Benchmark these compression methods on the same workload and make sure crashes count against them.",
+    "expected": "experiments"
+  },
+  {
+    "request": "You around?",
+    "expected": "none"
+  },
+  {
+    "request": "Hey there!",
+    "expected": "none"
+  },
+  {
+    "request": "Create an interactive timeline I can scrub backward and forward to watch the shoreline shift.",
+    "expected": "production"
+  },
+  {
+    "request": "I need this logo as a transparent PNG under 200 KB.",
+    "expected": "delivery"
+  },
+  {
+    "request": "Bring the running issue register up to date from these meeting notes, keeping reopened entries distinct from new ones.",
+    "expected": "continuity"
+  },
+  {
+    "request": "Find the original paper behind this claim about sleep in migrating birds and tell me which species it covered.",
+    "expected": "evidence"
+  },
+  {
+    "request": "Which edition of the sailing handbook introduced the new flag sequence? Point me to the page.",
+    "expected": "evidence"
+  },
+  {
+    "request": "What should the outgoing lab shift leave for the incoming team so no sample loses its place in the queue?",
+    "expected": "coordination"
+  },
+  {
+    "request": "Devise a way to pit the two packing techniques against each other without giving the more experienced crew an advantage.",
+    "expected": "experiments"
+  },
+  {
+    "request": "See whether the advertised record for the largest mosaic still stands and identify the body that recognizes it.",
+    "expected": "evidence"
+  },
+  {
+    "request": "What could I say at the microphone to welcome first-time speakers to a town meeting?",
+    "expected": "communication"
+  },
+  {
+    "request": "Can you exercise the import wizard against malformed rows and report which ones it incorrectly accepts?",
+    "expected": "verification"
+  },
+  {
+    "request": "Lay out these pantry labels on a sheet of 24 stickers with the cut lines exactly as marked.",
+    "expected": "delivery"
+  },
+  {
+    "request": "How do we catch missing attachments after moving all our case records to the new system?",
+    "expected": "verification"
+  },
+  {
+    "request": "Build a monochrome wall calendar for next April as an editable document with space for notes.",
+    "expected": "delivery"
+  },
+  {
+    "request": "Make a looping animation of a paper boat bobbing on a pond with no visible jump at the seam.",
+    "expected": "production"
+  },
+  {
+    "request": "We changed both the envelope and the appeal letter. How can we isolate what actually drives donations in the next mailing?",
+    "expected": "experiments"
+  },
+  {
+    "request": "Talk a new apprentice through reading a vernier scale, starting with where to put the zero.",
+    "expected": "communication"
+  },
+  {
+    "request": "Convert this rainfall series to inches and flag the longest dry spell.",
+    "expected": "analysis"
+  },
+  {
+    "request": "We have three curators’ independent assessments of the same collection. Consolidate them by accession number and preserve dissent.",
+    "expected": "continuity"
+  },
+  {
+    "request": "My recipe uses 320 g of flour for eight rolls. How much do I need for thirty?",
+    "expected": "analysis"
+  },
+  {
+    "request": "Patch the date parser so it stops silently rolling invalid days into the next month.",
+    "expected": "engineering"
+  },
+  {
+    "request": "Move these tables to the new schema and demonstrate that no foreign key relationships were lost.",
+    "expected": "verification"
+  },
+  {
+    "request": "Draw a scalable vector floor map with the exits highlighted and a legend in the lower corner.",
+    "expected": "delivery"
+  },
+  {
+    "request": "Oh wow.",
+    "expected": "none"
+  },
+  {
+    "request": "Plan a crossover study of two keyboard layouts that allows for practice effects.",
+    "expected": "experiments"
+  },
+  {
+    "request": "Recover the rationale for the original trail alignment from our past conversations.",
+    "expected": "continuity"
+  },
+  {
+    "request": "How should the registrar, librarian and tutors work together to onboard late arrivals without duplicating paperwork?",
+    "expected": "coordination"
+  },
+  {
+    "request": "Create a playable rhythm exercise that speeds up after three correct taps and lets me start over.",
+    "expected": "production"
+  },
+  {
+    "request": "We keep losing requests between reception and dispatch. Define the transfer process and who acknowledges receipt.",
+    "expected": "coordination"
+  },
+  {
+    "request": "I need a tactful reply declining another unpaid panel invitation.",
+    "expected": "communication"
+  },
+  {
+    "request": "Review this diff for resource leaks before I merge it.",
+    "expected": "engineering"
+  },
+  {
+    "request": "Make a print-ready A4 poster from this concert lineup and give me the PDF.",
+    "expected": "delivery"
+  },
+  {
+    "request": "Find the first month the rolling twelve-month balance went negative in this ledger.",
+    "expected": "analysis"
+  },
+  {
+    "request": "What was the change in average class size weighted by days in session?",
+    "expected": "analysis"
+  },
+  {
+    "request": "Haha, same.",
+    "expected": "none"
+  },
+  {
+    "request": "Look over the caching patch for stale reads and point to the lines that need changing.",
+    "expected": "engineering"
+  }
+]

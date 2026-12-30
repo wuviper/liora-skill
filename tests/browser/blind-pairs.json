@@ -1,0 +1,442 @@
+[
+  {
+    "expected": "decisions",
+    "request": "Choose a pump for a pond that needs at least 800 liters per hour. The smaller model moves 820 and draws 22 watts. The larger moves 960 and draws 30. Low running cost matters most."
+  },
+  {
+    "expected": "experiments",
+    "request": "How can we tell which of our two pond pumps really uses less power for the same amount of water moved? Lay out a bench trial that accounts for lift height and warm-up."
+  },
+  {
+    "expected": "communication",
+    "request": "Draft a calm reply to a gardener who thinks our seed packets guarantee a harvest in 60 days. Explain that the estimate starts at transplanting and varies with weather."
+  },
+  {
+    "expected": "evidence",
+    "request": "Find out whether the seed supplier actually counts its 60 days from transplanting. Quote the relevant line from the attached growing guide and note any varieties it excludes."
+  },
+  {
+    "expected": "experiments",
+    "request": "Set up a tasting to isolate the effect of grind size on bitterness. Tell us how to rotate cups and keep changes in water temperature from skewing the result."
+  },
+  {
+    "expected": "communication",
+    "request": "Teach a new barista why grind size affects brew time. Give me a three-sentence explanation they can remember during a busy shift."
+  },
+  {
+    "expected": "delivery",
+    "request": "Set the supplied cookbook recipes in a two-column booklet PDF with page numbers and a contents page. Keep each ingredient list together."
+  },
+  {
+    "expected": "coordination",
+    "request": "Organize the cookbook layout project using the contributor list. Identify who collects recipes, who clears image rights and what the printer must receive before proofing."
+  },
+  {
+    "expected": "engineering",
+    "request": "Fix the attached image decoder so it handles rotated portraits without swapping their dimensions twice. Keep landscape images unchanged."
+  },
+  {
+    "expected": "experiments",
+    "request": "Set up a fair speed comparison of our two image decoders using the supplied photo collection. Balance file sizes and cold starts and specify how to count failed decodes."
+  },
+  {
+    "expected": "analysis",
+    "request": "Reconcile the attached pantry stock sheets and give me the exact shortfall in grams for each ingredient after converting all the kilogram entries."
+  },
+  {
+    "expected": "verification",
+    "request": "Build a reusable set of acceptance cases for our pantry importer. Include mixed gram and kilogram rows, a missing unit and a deliberately wrong conversion with the expected outcome for each."
+  },
+  {
+    "expected": "production",
+    "request": "Combine the supplied aquarium footage and narration into a two-minute tour. Align each species name with its first appearance and finish on the reef panorama."
+  },
+  {
+    "expected": "experiments",
+    "request": "How can we tell whether visitors learn more from a narrated or silent aquarium tour? Keep the visual content comparable and account for people who leave early."
+  },
+  {
+    "expected": "engineering",
+    "request": "The gallery thumbnail refresher skips new work when two uploads have the same timestamp. Patch the attached worker so both appear and existing thumbnails stay intact."
+  },
+  {
+    "expected": "decisions",
+    "request": "Should our gallery use hourly or nightly thumbnail refreshes? We have a limit of 30 runs a day and artists need new work visible within two hours. Recommend a cadence and a fallback for missed runs."
+  },
+  {
+    "expected": "engineering",
+    "request": "Fix the attached event calendar widget so switching months never clears the selected show when it still falls in the visible grid."
+  },
+  {
+    "expected": "coordination",
+    "request": "Organize the switch to the new event calendar across the web and box office teams. Show what each team must finish before the other can proceed and who authorizes opening bookings."
+  },
+  {
+    "expected": "engineering",
+    "request": "Repair the attached seat allocator so a party of four is never split across an aisle when four adjacent seats are available in another row."
+  },
+  {
+    "expected": "verification",
+    "request": "Build a regression suite for the seat allocator with explicit expected seat numbers. Include an aisle break, an already occupied seat and a request larger than the room."
+  },
+  {
+    "expected": "evidence",
+    "request": "Which definition of on-time departure did the transit board use last spring? Check the attached board minutes and rider charter for whether cancellations counted and cite the applicable passage."
+  },
+  {
+    "expected": "analysis",
+    "request": "From the attached bus logs, work out the share of scheduled departures that left within five minutes of the listed time. Count cancellations as late and break it down by route."
+  },
+  {
+    "expected": "production",
+    "request": "Make a playable four-pad drum panel with the supplied sounds. Light each pad on touch or keyboard input and let me stop all sounds and reset the panel."
+  },
+  {
+    "expected": "engineering",
+    "request": "Find and fix the duplicate event binding in the attached drum pad app. One tap currently plays two beats after the settings panel is reopened."
+  },
+  {
+    "expected": "continuity",
+    "request": "Reconstruct where we left the lighthouse exhibit after our last two editorial rounds. Which opening date did we agree to print, which caption was deferred and what still needs a ruling?"
+  },
+  {
+    "expected": "evidence",
+    "request": "Check whether the claim that this lighthouse opened in 1886 holds up against the supplied harbor register and newspaper clippings. Distinguish the first light from the dedication."
+  },
+  {
+    "expected": "analysis",
+    "request": "Use the attached ticket export to find the median wait by queue. Exclude reopened tickets and express the result in minutes."
+  },
+  {
+    "expected": "engineering",
+    "request": "Repair the queue report query in the attachment. It counts reopened tickets twice and drops queues with no completed tickets."
+  },
+  {
+    "expected": "experiments",
+    "request": "Design a reader study to find out whether narrow or wide columns help visitors follow our gallery guide. Control for familiarity with the paintings and reading order."
+  },
+  {
+    "expected": "delivery",
+    "request": "Typeset the supplied gallery guide in narrow columns and export a six-page PDF. Keep captions beside their paintings and prevent single lines spilling onto a new page."
+  },
+  {
+    "expected": "communication",
+    "request": "Write a short message asking the lighting crew to leave the west aisle clear during load-in. Keep the tone collegial and include a reason guests will understand."
+  },
+  {
+    "expected": "coordination",
+    "request": "Use the attached venue diagram and crew list to organize load-in. Assign the west aisle check, identify which carts must move first and spell out how the lighting crew gets clearance."
+  },
+  {
+    "expected": "continuity",
+    "request": "Go back through our orchard visit thread and tell me which Saturday we actually reserved. Separate tentative headcounts from confirmed places and flag any cancellation we never acknowledged."
+  },
+  {
+    "expected": "decisions",
+    "request": "We have two free Saturdays for the orchard visit. The first has space for 18 and costs $90. The second holds 24 and costs $125. Pick a date for our group of 19 if one person might cancel by Friday."
+  },
+  {
+    "expected": "engineering",
+    "request": "Correct the attached route planner so it skips closed paths even when a cached shortcut crosses one. Preserve routes that use only open paths."
+  },
+  {
+    "expected": "continuity",
+    "request": "Go through our earlier discussions of the route planner and summarize the behavior we agreed on for closed paths. Identify any exception still awaiting approval."
+  },
+  {
+    "expected": "communication",
+    "request": "Write a friendly invitation to our pottery club night at the studio. Mention that all clay is included and ask guests to bring an apron. Keep it under 60 words."
+  },
+  {
+    "expected": "decisions",
+    "request": "Our pottery club can rent the hall for $240 plus $6 per guest or the studio for $380 flat. We expect 20 to 30 people. Which should we book if we want to keep the worst possible bill low?"
+  },
+  {
+    "expected": "communication",
+    "request": "Write release notes for store staff about the till rounding change. Explain that only cash totals round to the nearest five cents and card totals stay exact."
+  },
+  {
+    "expected": "engineering",
+    "request": "Fix the attached till routine so only the final cash total rounds to the nearest five cents. It currently rounds individual items and sometimes changes card payments."
+  },
+  {
+    "expected": "coordination",
+    "request": "Build a receiving plan for the new depot from the supplied staffing sheet. Specify who unloads each truck, who resolves damaged crates and when stock can pass to the floor team."
+  },
+  {
+    "expected": "analysis",
+    "request": "Use the packing slips to total how many crates reached each depot. Treat repeated scans of a crate at the same depot as a single arrival."
+  },
+  {
+    "expected": "delivery",
+    "request": "Generate the conference badge PDF from the supplied sample names. Fit eight badges per A4 sheet, include crop marks and keep every name inside its border."
+  },
+  {
+    "expected": "verification",
+    "request": "Give me a reusable preflight routine for our badge PDFs. It should catch missing fonts, oversized pages and one intentionally clipped name before printing."
+  },
+  {
+    "expected": "experiments",
+    "request": "How should we compare morning and evening watering in the greenhouse without sunnier benches or uneven pot sizes biasing growth? Specify how to assign plants and record losses."
+  },
+  {
+    "expected": "coordination",
+    "request": "Turn the approved greenhouse watering trial into a work plan for the attached team. Assign the morning rounds, log collection and transfer of results to the grower."
+  },
+  {
+    "expected": "verification",
+    "request": "Give me a reusable acceptance suite for the choir roster import. Include two singers with the same name, a repeated membership number and a row missing its section."
+  },
+  {
+    "expected": "continuity",
+    "request": "Reconcile the two reviewers’ notes on our choir roster import. Tell me which duplicate-name cases they both cleared, which only one covered and which remain disputed."
+  },
+  {
+    "expected": "decisions",
+    "request": "Fit a 45-minute sound check and two 30-minute rehearsals between 2 and 4. The choir arrives at 3 and must rehearse last. Give me the slot times with equal breaks between sessions."
+  },
+  {
+    "expected": "coordination",
+    "request": "For the choir concert, turn the attached crew roster and stage notes into a setup plan. Show who signs off the microphones, who takes over after sound check and what would hold up rehearsal."
+  },
+  {
+    "expected": "analysis",
+    "request": "Our market stall sold 36 bags of beans at $12 each and refunded two in full. All 36 bags cost us $10 each and the returns were discarded. What was our gross margin on net sales?"
+  },
+  {
+    "expected": "communication",
+    "request": "Explain to first-time market vendors in two short paragraphs why a 20% markup on cost leaves less than a 20% margin on sales. Use a $10 bag of beans as the example."
+  },
+  {
+    "expected": "analysis",
+    "request": "How much of the museum floor is occupied by exhibits? Use the dimensions in the supplied floor plan and avoid double-counting overlapping display areas."
+  },
+  {
+    "expected": "delivery",
+    "request": "Export a clean vector floor plan of the museum as an SVG using the supplied measurements. Put display areas and walking routes on separate named layers."
+  },
+  {
+    "expected": "continuity",
+    "request": "Review our last two listening sessions and tell me which changes to the harbor soundscape we agreed to keep. Separate the guest curator’s suggestions from approved edits."
+  },
+  {
+    "expected": "production",
+    "request": "Mix the supplied harbor recordings into a one-minute soundscape. Start with distant gulls, bring the ferry horn forward halfway through and ease back to waves."
+  },
+  {
+    "expected": "coordination",
+    "request": "Put together a crew plan for recording our puppet show. Cover sound setup, cues, prop changes and who hands the recordings to the editor."
+  },
+  {
+    "expected": "production",
+    "request": "Cut the supplied puppet show footage into a 45-second teaser. Sync the applause to the bow and let the curtain close fully before the last frame."
+  },
+  {
+    "expected": "coordination",
+    "request": "Use the supplied volunteer roster to organize the next book drive. Assign collection sites, identify who can release full bins and name the person responsible for the final count."
+  },
+  {
+    "expected": "continuity",
+    "request": "Recover the book drive commitments from our last three volunteer calls. Flag sites where a later update replaced an earlier promise and any bin pickup still in doubt."
+  },
+  {
+    "expected": "experiments",
+    "request": "Plan a head-to-head trial of two parcel scanners for a busy sorting line. Balance operator experience and label damage and track retries alongside throughput."
+  },
+  {
+    "expected": "verification",
+    "request": "Write a repeatable acceptance procedure for the parcel scanner. Specify expected output for a known label, an unreadable label and two rapid scans of the same parcel."
+  },
+  {
+    "expected": "communication",
+    "request": "Write a gentle reminder for library patrons that renewing a book twice is the limit. Include a sentence about what to do if they still need it."
+  },
+  {
+    "expected": "verification",
+    "request": "Give our library clerks a reusable set of checkout scenarios with expected results for the two-renewal limit. Cover a third attempt and a book returned and borrowed again."
+  },
+  {
+    "expected": "decisions",
+    "request": "Pick a paper size for our trail map. A4 costs 12 cents per copy and A3 costs 21 cents. We need 600 copies for under $100 and both sizes meet the legibility requirement."
+  },
+  {
+    "expected": "delivery",
+    "request": "Lay out the supplied trail map and legend on one A4 landscape sheet and export a print-ready PDF with a 6 mm clear margin."
+  },
+  {
+    "expected": "delivery",
+    "request": "Use the supplied invoice text and logo to create a single-page printable PDF. Wrap long product names and align the tax amounts along the right edge."
+  },
+  {
+    "expected": "engineering",
+    "request": "Fix the attached invoice renderer so long product names wrap without pushing the tax amount off the page. Preserve existing page breaks for short orders."
+  },
+  {
+    "expected": "engineering",
+    "request": "Patch the attached sensor driver to discard the stale first reading after wake-up without dropping valid samples during normal operation."
+  },
+  {
+    "expected": "evidence",
+    "request": "Does the sensor manual promise that the first reading after wake-up is valid? Check the supplied revisions and cite any firmware exceptions."
+  },
+  {
+    "expected": "analysis",
+    "request": "The bakery bought five packs of 50 cartons at $17 each and three packs of 80 at $26 each. We filled 420 cartons. What did we spend per filled carton, including the unused stock?"
+  },
+  {
+    "expected": "decisions",
+    "request": "A bakery needs 420 cartons. Packs of 50 cost $17 and packs of 80 cost $26. Which mix should we buy to spend the least while covering the order?"
+  },
+  {
+    "expected": "continuity",
+    "request": "Trace the changes to our swimming pool guest policy across the three meeting records. Which exceptions survived the final vote and which were only proposed?"
+  },
+  {
+    "expected": "communication",
+    "request": "Rewrite our swimming pool guest policy in plain English for families. Keep the two exceptions in the supplied text and stay under 90 words."
+  },
+  {
+    "expected": "analysis",
+    "request": "From these kiln logs, calculate electricity used per usable tile for each firing. Meter readings are cumulative and cracked tiles count as waste."
+  },
+  {
+    "expected": "experiments",
+    "request": "Design a trial of two kiln settings to see which uses less electricity per usable tile. Account for clay batches, shelf position and cracked tiles."
+  },
+  {
+    "expected": "analysis",
+    "request": "Using the final room ledger, calculate the number of occupied desk hours by week. Subtract closures and merge overlapping bookings for the same desk."
+  },
+  {
+    "expected": "continuity",
+    "request": "Look back at our room booking discussions and recover the desk rules we left in force. Distinguish temporary closures from lasting changes and list any unanswered requests."
+  },
+  {
+    "expected": "evidence",
+    "request": "Do the attached acoustic studies support the claim that felt panels reduce echo in rooms as large as our gym? Cite the room sizes and any contrary findings."
+  },
+  {
+    "expected": "experiments",
+    "request": "Plan a fair trial of felt and cork panels in our gym. Explain where to put the microphones and how to control for occupancy and background noise."
+  },
+  {
+    "expected": "production",
+    "request": "Make a seamless 30-second loop from the attached dawn bird recording. Keep the territorial call intact and remove the microphone bump near the end."
+  },
+  {
+    "expected": "evidence",
+    "request": "Did the bird guide correctly identify this call as a dawn territorial song? Compare the attached recording with the supplied field notes and reference clips. Give timestamps supporting or undermining the label."
+  },
+  {
+    "expected": "coordination",
+    "request": "Organize the sculpture entries using the attached exhibitor roster. Assign responsibility for collecting forms, checking dimensions and transferring approved pieces to the installation team."
+  },
+  {
+    "expected": "evidence",
+    "request": "Does the exhibition handbook require a separate entry form for each sculpture? Check the attached handbook and late amendments and point me to the controlling clause."
+  },
+  {
+    "expected": "production",
+    "request": "Make a 12-second planetarium opener from the supplied star fields. Fade from black, bring in the title after three seconds and end on a still sky without lettering."
+  },
+  {
+    "expected": "decisions",
+    "request": "Schedule three 12-minute planetarium shows from 1 to 2 with at least five minutes for resets. The last audience needs to leave by 1:55. Give me the latest feasible start for each show."
+  },
+  {
+    "expected": "communication",
+    "request": "Give me five short headlines for a neighborhood repair fair poster. Make them warm and playful without promising that every item can be fixed."
+  },
+  {
+    "expected": "delivery",
+    "request": "Turn the supplied repair fair headline, date and tool illustration into an A3 poster PDF. Keep the illustration sharp and all lettering inside the trim area."
+  },
+  {
+    "expected": "production",
+    "request": "Edit the recorded garden tour welcome into a 15-second audio clip. Remove the opening cough, lower the wind noise and fade into the supplied birdsong."
+  },
+  {
+    "expected": "communication",
+    "request": "Write a 40-word spoken welcome for our garden tour that draws attention to the scent of the herbs. Avoid botanical terms."
+  },
+  {
+    "expected": "production",
+    "request": "Turn the supplied lunar phases illustrations into a classroom viewer. Let students step through all eight phases in either direction and reset to the new moon."
+  },
+  {
+    "expected": "delivery",
+    "request": "Turn the supplied lunar phases illustrations into a one-page classroom chart PDF. Label all eight phases and keep the sequence readable in grayscale."
+  },
+  {
+    "expected": "continuity",
+    "request": "From the old dye trial notebooks, recover which wash settings we settled on and where the two reviewers disagreed about fading. Keep abandoned settings separate."
+  },
+  {
+    "expected": "experiments",
+    "request": "Design a wash trial for two fabric dyes that can distinguish fading from differences in the original color depth. Include repeat washes and blinded scoring."
+  },
+  {
+    "expected": "evidence",
+    "request": "Find the exact cutoff for overnight parking in the attached campsite rules. Check whether the summer bulletin changes it for tent pitches."
+  },
+  {
+    "expected": "verification",
+    "request": "Create a repeatable checklist for the campsite parking gate. Entry is allowed before 10 pm and blocked from 10 pm onward. Include boundary times and a pass with a malformed date."
+  },
+  {
+    "expected": "production",
+    "request": "Turn the supplied cycling club lap splits into a replay where I can pause, scrub and restart the riders on the course map. Keep the markers aligned with the clock."
+  },
+  {
+    "expected": "analysis",
+    "request": "From the cycling club lap splits, compute each rider’s average speed over the full course. Include rest time and show kilometers per hour to one decimal place."
+  },
+  {
+    "expected": "verification",
+    "request": "Create a repeatable test script for the language lab player. Cover pausing mid-word, resuming after a lost connection and reaching the last clip without looping."
+  },
+  {
+    "expected": "production",
+    "request": "Build a language lab player for the supplied clips. Let learners slow down a phrase, replay it and move to the next one. Show a clear finish screen after the last clip."
+  },
+  {
+    "expected": "continuity",
+    "request": "Recover the latest agreed layout for the seed catalog from the marked proofs and our earlier replies. List any cover changes we never approved."
+  },
+  {
+    "expected": "delivery",
+    "request": "Create the seed catalog cover from the supplied title and flower photos. Export a full-bleed PDF with 3 mm bleed and embedded fonts."
+  },
+  {
+    "expected": "delivery",
+    "request": "Crop the canal spur from the supplied historical map and export a 300 dpi TIFF for an 8-inch square display. Retain the north arrow and scale bar."
+  },
+  {
+    "expected": "evidence",
+    "request": "Identify which of the supplied historical maps first shows the canal spur. Cite the sheet and edition and flag any undated map that makes the claim uncertain."
+  },
+  {
+    "expected": "coordination",
+    "request": "Map out the work for moving our photo library to shared storage. Use the supplied team list to assign preparation, transfer, sign-off and escalation if a folder is locked."
+  },
+  {
+    "expected": "verification",
+    "request": "Give me a rerunnable check for our photo library move that detects missing originals even when thumbnails survive. Show how to prove it catches a substituted image."
+  },
+  {
+    "expected": "evidence",
+    "request": "Does the 8:40 ferry still run on winter Sundays? Check the attached timetable and service notices and cite the entry that applies to our January tour."
+  },
+  {
+    "expected": "decisions",
+    "request": "We can take the 8:10 ferry arriving at 9:05 or the 8:40 arriving at 9:35. Pick a sailing for a 10:00 tour with a 20-minute walk and a possible 15-minute delay."
+  },
+  {
+    "expected": "decisions",
+    "request": "Our archive move takes six hours plus two hours to roll back. We have windows of 7 hours on Friday or 10 on Sunday. Pick the safer window and give us a cutoff for turning back."
+  },
+  {
+    "expected": "verification",
+    "request": "Before we move the archive, give me a repeatable way to catch missing scans, changed timestamps and broken folder links on the destination. Include a sample failure we can plant."
+  }
+]

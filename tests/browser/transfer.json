@@ -1,0 +1,266 @@
+[
+  {
+    "request": "We can book the orchard at dawn for $90 or at noon for $60 plus $8 per guest for shade. Which slot should we take for six guests?",
+    "expected": "decisions"
+  },
+  {
+    "request": "We booked the orchard at dawn for six guests. Write a warm invitation that makes the early start sound appealing and reminds everyone to bring boots.",
+    "expected": "communication"
+  },
+  {
+    "request": "Write a short museum caption for children about how a clay seal kept a grain jar closed.",
+    "expected": "communication"
+  },
+  {
+    "request": "The museum catalogue describes a grain jar seal, but the excavation notes say the clay was loose nearby. What can we safely claim about its use?",
+    "expected": "evidence"
+  },
+  {
+    "request": "The ferry log lists 72 boardings and the harbor bulletin says 72 passengers made the crossing. Does the log support that wording?",
+    "expected": "evidence"
+  },
+  {
+    "request": "The ferry log lists 72 boardings at $4 each, including 12 half fares and 5 free crew trips. How much fare revenue did we collect?",
+    "expected": "analysis"
+  },
+  {
+    "request": "Our dye samples use 3 grams of pigment per 250 ml. Work out how much pigment we need for eight 600 ml batches.",
+    "expected": "analysis"
+  },
+  {
+    "request": "Lay out the dye samples in a printable PDF swatch book with eight spaces for fabric scraps and a pigment field under each.",
+    "expected": "delivery"
+  },
+  {
+    "request": "Turn the seed inventory into a downloadable CSV with one row per packet and the leading zeros intact.",
+    "expected": "delivery"
+  },
+  {
+    "request": "Our seed inventory exporter drops leading zeros from packet IDs. Patch the conversion so IDs survive and quantities stay numeric.",
+    "expected": "engineering"
+  },
+  {
+    "request": "Fix the bike rental app so returning a bike twice cannot free a second dock.",
+    "expected": "engineering"
+  },
+  {
+    "request": "We are introducing bike returns at partner depots. Map out who trains the attendants, who activates each dock and who takes over if a depot goes offline.",
+    "expected": "coordination"
+  },
+  {
+    "request": "Organize the changeover to reusable trays in three cafeterias. Assign responsibility for collection, washing and restocking between shifts.",
+    "expected": "coordination"
+  },
+  {
+    "request": "How could we find out whether reusable trays slow the cafeteria line compared with disposable trays when lunch crowds vary?",
+    "expected": "experiments"
+  },
+  {
+    "request": "Design a trial to see whether sorting parcels by neighborhood beats sorting by street for the same delivery crews.",
+    "expected": "experiments"
+  },
+  {
+    "request": "Give me a reusable set of input parcels and expected bins that will catch a street sorter putting identical street names from different neighborhoods together.",
+    "expected": "verification"
+  },
+  {
+    "request": "Build a suite of repeatable checks for our choir enrollment rules, including moving a singer off the waiting list when someone leaves.",
+    "expected": "verification"
+  },
+  {
+    "request": "Look back through our choir planning chats. What did we settle on for waiting list priority, and did the later discussion of siblings change it?",
+    "expected": "continuity"
+  },
+  {
+    "request": "Remind me which sounds I wanted in the lighthouse exhibit and which ones I ruled out after the first listening session.",
+    "expected": "continuity"
+  },
+  {
+    "request": "Make a 20-second soundscape for the lighthouse exhibit with surf in the foreground and a distant bell emerging halfway through.",
+    "expected": "production"
+  },
+  {
+    "request": "Create a playable climbing wall route picker where visitors tap holds to build a route and can undo their last tap.",
+    "expected": "production"
+  },
+  {
+    "request": "Our climbing wall has 90 minutes free and each route takes 18 minutes plus 5 minutes to reset between routes. Fit in as many routes as possible and give start times.",
+    "expected": "decisions"
+  },
+  {
+    "request": "The archive offers cold storage with a retrieval fee or a higher flat monthly rate. Which contract suits us if requests double during summer?",
+    "expected": "decisions"
+  },
+  {
+    "request": "The archive brochure promises same-day retrieval but the contract says next business day. Identify the promise we can substantiate and quote the relevant clause.",
+    "expected": "evidence"
+  },
+  {
+    "request": "Write a two-sentence explanation for gardeners of why the rain gauge reads less under a tree.",
+    "expected": "communication"
+  },
+  {
+    "request": "Our rain gauges collected 14, 19 and 22 mm in the open and 8, 12 and 16 mm under trees. Calculate the percentage shortfall across the three storms combined.",
+    "expected": "analysis"
+  },
+  {
+    "request": "Compare the field notebook and the map legend to establish which cave entrances were actually surveyed in June.",
+    "expected": "evidence"
+  },
+  {
+    "request": "Produce a single-page vector map of the surveyed cave entrances with a scale bar and a legend that remains readable in grayscale.",
+    "expected": "delivery"
+  },
+  {
+    "request": "Given the pottery orders below, total the number of boxed mugs by glaze, counting a pair as two and excluding cancellations.",
+    "expected": "analysis"
+  },
+  {
+    "request": "Correct the pottery shop query that counts a pair of mugs as one item and includes cancelled orders.",
+    "expected": "engineering"
+  },
+  {
+    "request": "Export a folded pocket guide to the volunteer check-in desks, with a floor plan on the inside and desk numbers on the cover.",
+    "expected": "delivery"
+  },
+  {
+    "request": "Set up the volunteer check-in operation across four desks. Spell out the handoffs between greeters and badge staff and cover the lunch break.",
+    "expected": "coordination"
+  },
+  {
+    "request": "The telescope viewer freezes when I zoom out during a tile download. Find the offending code and make zooming safe during a download.",
+    "expected": "engineering"
+  },
+  {
+    "request": "How should we measure whether a larger tile cache makes the telescope viewer smoother during zooming without giving one version a warm start?",
+    "expected": "experiments"
+  },
+  {
+    "request": "Plan the move of costume loans to the new desk. Assign the key handover, inventory signoff and coverage for returns during the move.",
+    "expected": "coordination"
+  },
+  {
+    "request": "Create a repeatable audit for the costume loan database move that catches lost return dates and loans accidentally assigned to another actor.",
+    "expected": "verification"
+  },
+  {
+    "request": "Set up a blind tasting to learn whether grinding spices just before cooking improves the same soup across several kitchens.",
+    "expected": "experiments"
+  },
+  {
+    "request": "Pull together the independent reviewers’ notes on the soup recipe by ingredient. Show where they agreed and which suggestions still need the cook’s call.",
+    "expected": "continuity"
+  },
+  {
+    "request": "Specify reproducible checks for a railway ticket kiosk that must clear the previous passenger’s selections after a timeout.",
+    "expected": "verification"
+  },
+  {
+    "request": "Build a clickable railway kiosk mockup that lets me select a destination, see the timeout warning and resume before the screen resets.",
+    "expected": "production"
+  },
+  {
+    "request": "From our earlier conversations, recover the constraints we agreed on for the island trip and note which survived the change in departure port.",
+    "expected": "continuity"
+  },
+  {
+    "request": "For the island trip, pick the sailing that gets us to the trail by noon with the shortest wait given these bus connections.",
+    "expected": "decisions"
+  },
+  {
+    "request": "Animate a paper crane unfolding into a square in six seconds, with a pause at each crease.",
+    "expected": "production"
+  },
+  {
+    "request": "Give me three playful opening lines for a paper crane workshop that put nervous beginners at ease.",
+    "expected": "communication"
+  },
+  {
+    "request": "We have two kilns and one glazing crew. Work backward from Friday pickup and give me a firing timetable that leaves time for cooling.",
+    "expected": "decisions"
+  },
+  {
+    "request": "Each kiln draws 4.2 kW for three hours and 1.6 kW for two hours per firing. Calculate the electricity bill for six firings at 18 cents per kWh.",
+    "expected": "analysis"
+  },
+  {
+    "request": "Draft the wording for a friendly sign asking readers to leave borrowed puzzles on the library return cart.",
+    "expected": "communication"
+  },
+  {
+    "request": "Make a print-ready A5 sign for the library puzzle return cart using the supplied wording and a large arrow pointing left.",
+    "expected": "delivery"
+  },
+  {
+    "request": "The weather station recorded a gap just after sunset. From the power and receiver logs, can we tell whether the station stopped transmitting or the receiver went down?",
+    "expected": "evidence"
+  },
+  {
+    "request": "The weather station receiver skips the first reading after every reconnect. Trace the fault in the reconnect handler and patch it.",
+    "expected": "engineering"
+  },
+  {
+    "request": "With 48 tents, six per van and two vans making three trips each, how many tents would still be at the warehouse?",
+    "expected": "analysis"
+  },
+  {
+    "request": "Organize the tent deliveries from warehouse to campsite. Assign loading, dispatch and receipt duties and explain who handles a missing van.",
+    "expected": "coordination"
+  },
+  {
+    "request": "Create a downloadable monochrome seating chart for the recital hall with row letters visible when printed at half size.",
+    "expected": "delivery"
+  },
+  {
+    "request": "Devise a study to see if row letters on the recital hall seating chart help first-time visitors find their seats faster than color bands.",
+    "expected": "experiments"
+  },
+  {
+    "request": "Change the aquarium feeder firmware so a clock reset cannot trigger an extra feeding.",
+    "expected": "engineering"
+  },
+  {
+    "request": "Write a repeatable test matrix for the aquarium feeder covering clock resets before, during and after a scheduled feeding, with exact expected feed counts.",
+    "expected": "verification"
+  },
+  {
+    "request": "We are opening a second repair café. Lay out which team handles donated tools, intake training and opening clearance, including dependencies.",
+    "expected": "coordination"
+  },
+  {
+    "request": "Check our previous planning notes for the second repair café. Which team did we originally put in charge of donated tools, and did that change?",
+    "expected": "continuity"
+  },
+  {
+    "request": "How can we tell whether a slower narration helps learners remember more weaving steps while keeping the lesson content identical?",
+    "expected": "experiments"
+  },
+  {
+    "request": "Record a slow spoken weaving lesson from this script, leaving four seconds of silence after each step for practice.",
+    "expected": "production"
+  },
+  {
+    "request": "Give me regression cases for the greenhouse vent controller with expected positions just below, at and above each temperature threshold.",
+    "expected": "verification"
+  },
+  {
+    "request": "Pick a time to replace the greenhouse vent controller from the forecast and crew availability, with a backup window if the morning gets too hot.",
+    "expected": "decisions"
+  },
+  {
+    "request": "Recover my earlier preferences for the tone of the neighborhood newsletter and identify any exceptions I made for fundraising appeals.",
+    "expected": "continuity"
+  },
+  {
+    "request": "Draft a neighborhood newsletter appeal for donated winter coats in a neighborly tone without making readers feel guilty.",
+    "expected": "communication"
+  },
+  {
+    "request": "Turn the harbor footage into a silent 15-second loop showing a rope passing from the deckhand to the dock worker and back.",
+    "expected": "production"
+  },
+  {
+    "request": "From the harbor footage and dock worker’s account, establish the last moment we can confirm who held the rope and cite the frame time.",
+    "expected": "evidence"
+  }
+]

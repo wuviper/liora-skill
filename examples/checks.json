@@ -1,0 +1,5 @@
+[
+  {"file":"sign.txt","kind":"text","rules":{"lines":1,"max_width":42,"contains":["Gallery"]}},
+  {"file":"visits.csv","kind":"csv","rules":{"header":["day","guests"],"unique":["day"],"rows":2}},
+  {"file":"status.json","kind":"json","rules":{"keys":["day","open"],"one_line":true}}
+]

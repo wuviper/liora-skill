@@ -1,0 +1,178 @@
+[
+  {
+    "request": "My ticket app shows a successful transfer, but Sam has no ticket. What log entry would tell me whether delivery is pending or I used the wrong email address?",
+    "expected": "evidence"
+  },
+  {
+    "request": "The baggage desk says my suitcase was processed. Which scan should I ask for to tell whether it stayed at the airport or got loaded onto a different flight?",
+    "expected": "evidence"
+  },
+  {
+    "request": "Revise the travel profile we agreed on yesterday. Direct flights are still a must. Overnight flights are fine now, and I want the previous ban marked as retired in the profile.",
+    "expected": "continuity"
+  },
+  {
+    "request": "Please carry over my earlier meal preferences, including the low salt requirement. I eat dairy again, so leave a dated note showing that the dairy exclusion has ended.",
+    "expected": "continuity"
+  },
+  {
+    "request": "Make me an empty Excel workbook for tracking instrument loans. Put instrument ID, borrower, checkout date and due date across the top and pin that row when scrolling.",
+    "expected": "delivery"
+  },
+  {
+    "request": "Create a downloadable spreadsheet I can fill in at the plant nursery. I need headings for variety, pot size, price and bench number that stay on screen as I scroll down.",
+    "expected": "delivery"
+  },
+  {
+    "request": "Can you put my account of being nervous during the driving test into your own words? Stick to the feelings I described and skip any suggestions.",
+    "expected": "evidence"
+  },
+  {
+    "request": "Before we go further, tell me what you heard me say about my disappointment when the gallery rejected my painting. No interpretation or coaching, please.",
+    "expected": "evidence"
+  },
+  {
+    "request": "My balcony planter weighs 18 kg when wet. The brackets come in 15, 20 and 30 kg ratings. Which is the lowest rating that covers the weight plus my required 5 kg margin?",
+    "expected": "decisions"
+  },
+  {
+    "request": "I can spend up to $45 a month on mobile data. The 8 GB plan costs $29, 15 GB costs $44 and 25 GB costs $52. Which plan gives me the most data within budget?",
+    "expected": "decisions"
+  },
+  {
+    "request": "Trace the changes to our library policy for the staff handbook. At launch we allowed six books for three weeks. This fall we raised the cap to eight and kept the loan period.",
+    "expected": "continuity"
+  },
+  {
+    "request": "Show how our warranty terms changed between editions. The first covered parts and labor for a year. The second extended parts coverage to two years while labor stayed at one.",
+    "expected": "continuity"
+  },
+  {
+    "request": "My train leaves at 9:25 AM. I need 10 minutes to reach the platform after a 35-minute bus ride and a 12-minute walk to the bus. How late can I leave home if the bus comes immediately?",
+    "expected": "decisions"
+  },
+  {
+    "request": "The client needs the recording by 4 PM. Mixing takes 50 minutes, exporting takes 18 and uploading takes another 12, all in sequence. When must I begin mixing?",
+    "expected": "decisions"
+  },
+  {
+    "request": "Give me concrete CSV lines and their correct parsed fields to expose a reader that splits quoted commas or drops empty final columns.",
+    "expected": "verification"
+  },
+  {
+    "request": "List sample shopping baskets alongside the totals they should produce to catch a checkout bug. Every third identical item is free, and different flavors must count separately.",
+    "expected": "verification"
+  },
+  {
+    "request": "Brief the incoming curator on the sequence of exhibit changes. In January we agreed to display prints in the lobby on weekends. In April we switched to the east hall with the same weekend hours.",
+    "expected": "continuity"
+  },
+  {
+    "request": "Put our release agreements in date order for the new developer. In July we chose Friday deployments with two reviewers. In September we moved to Tuesdays and kept the review requirement.",
+    "expected": "continuity"
+  },
+  {
+    "request": "The pilot figures suggest our new warehouse layout cuts picking time by a third, but abandoned orders were left out. How should we run a fair comparison of both layouts?",
+    "expected": "experiments"
+  },
+  {
+    "request": "Our electric bike seems to go farther on the new battery, though the latest rides were mostly downhill. Design a range trial that would let us make a defensible comparison.",
+    "expected": "experiments"
+  },
+  {
+    "request": "Rewrite the warning 'Quota exceeded' for a parent trying to register a fourth child when each household can book up to three places.",
+    "expected": "communication"
+  },
+  {
+    "request": "Give me friendlier wording for the kiosk message 'Media unsupported' when a visitor inserts a bank card and the machine only accepts transit passes.",
+    "expected": "communication"
+  },
+  {
+    "request": "On Monday our drivers averaged 14 miles per trip over 12 trips. On Tuesday they averaged 20 miles over 18 trips. How many miles did the average trip cover across both days?",
+    "expected": "analysis"
+  },
+  {
+    "request": "A cafe sold 40 lunches at an average of $12 each and 60 dinners averaging $17. What did customers spend per meal on average for the whole day?",
+    "expected": "analysis"
+  },
+  {
+    "request": "Reconcile the two maintenance rounds into one running record per apartment. The morning crew logged a leak in 3B and a stuck latch in 5C. The evening crew found 3B still leaking and 5C repaired.",
+    "expected": "continuity"
+  },
+  {
+    "request": "Merge our scouting notes by trail. On Saturday we recorded a fallen tree on Birch and flooding on Pine. On Sunday the tree was still there but the water on Pine had drained.",
+    "expected": "continuity"
+  },
+  {
+    "request": "Our payroll upload stopped after some transfers went through. Lay out the handoffs between the payroll clerk and finance manager to resume the run without paying anyone twice.",
+    "expected": "coordination"
+  },
+  {
+    "request": "The badge machine jammed partway through a conference print run. Give the registration supervisor and print technician a restart checklist with clear responsibilities so nobody gets two badges.",
+    "expected": "coordination"
+  },
+  {
+    "request": "Write automated regression tests for our calendar sync that we can rerun after every release to detect dropped meetings, extra copies and shifts in start time.",
+    "expected": "verification"
+  },
+  {
+    "request": "Create a repeatable test suite for the shipping label renderer that flags absent barcodes, repeated labels and upside-down addresses after code changes.",
+    "expected": "verification"
+  },
+  {
+    "request": "The hotel advertises that every room has an ocean view. Based solely on the room survey, how much of that promise is substantiated?",
+    "expected": "evidence"
+  },
+  {
+    "request": "The grant proposal says all participants completed both workshops. Which parts of that claim do the attendance sheets actually establish?",
+    "expected": "evidence"
+  },
+  {
+    "request": "Several speakers are trading slots just before the conference. Assign responsibility for revising the schedule, notifying moderators and getting last-minute revisions to the streaming crew.",
+    "expected": "coordination"
+  },
+  {
+    "request": "We may have to switch soccer fields during the tournament. Set out who maintains the field assignments, who alerts the referees and how teams hear about any further moves.",
+    "expected": "coordination"
+  },
+  {
+    "request": "The editor remembers approving the final cut. From this project activity export, which version is the most recent one with a recorded sign-off?",
+    "expected": "evidence"
+  },
+  {
+    "request": "The tour guide says the whale reached the island. Looking only at the attached tag readings, where was its last documented position?",
+    "expected": "evidence"
+  },
+  {
+    "request": "Go back through our chats about the garden rota and tell me which shifts volunteers explicitly agreed to cover and which offers were still tentative.",
+    "expected": "continuity"
+  },
+  {
+    "request": "Pull together the casting commitments from our earlier exchanges. Which actors had already said yes to their parts, and whose replies were we still waiting for?",
+    "expected": "continuity"
+  },
+  {
+    "request": "The registrar thinks the loaned sculpture made it to the museum vault. How far along the route can you trace it using just the signed custody forms?",
+    "expected": "evidence"
+  },
+  {
+    "request": "Our producer is sure the film passed final color review. Reading the approval log, at what stage does the trail of documented sign-offs end?",
+    "expected": "evidence"
+  },
+  {
+    "request": "Modify the expense uploader so account numbers with leading zeros survive a CSV import intact.",
+    "expected": "engineering"
+  },
+  {
+    "request": "Fix the podcast feed exporter so it keeps the episode sequence supplied by the editor when several episodes share a publication timestamp.",
+    "expected": "engineering"
+  },
+  {
+    "request": "The theater backdrop has to be ready at 8 AM tomorrow. The primer must dry for six hours before I apply the topcoat, which then needs nine hours to cure. When should I apply each coat if application time is negligible?",
+    "expected": "decisions"
+  },
+  {
+    "request": "My data report is due at noon on Friday. The overnight processing job takes 11 hours and the charts take another three hours to render afterward. Give me the latest launch time for each job.",
+    "expected": "decisions"
+  }
+]

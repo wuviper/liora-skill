@@ -1,0 +1,78 @@
+{
+  "host": "generic",
+  "status": "ready",
+  "inputs": [
+    {
+      "source": "file",
+      "kind": "image",
+      "errors": 0,
+      "warnings": 0,
+      "id": "S1"
+    },
+    {
+      "source": "file",
+      "kind": "table",
+      "errors": 0,
+      "warnings": 0,
+      "id": "S2"
+    }
+  ],
+  "observations": [
+    {
+      "input": "S1",
+      "tool": "image",
+      "locate": "region and exact visible detail"
+    },
+    {
+      "input": "S2",
+      "tool": "table",
+      "locate": "sheet, row key, column and units"
+    }
+  ],
+  "product": {
+    "action": "inspect",
+    "kind": "text",
+    "tool": "text",
+    "review": "text"
+  },
+  "products": [
+    {
+      "action": "inspect",
+      "kind": "text",
+      "tool": "text",
+      "review": "text"
+    }
+  ],
+  "required_sources": {
+    "image": 1
+  },
+  "guides": [
+    "delivery",
+    "decisions"
+  ],
+  "execution": {
+    "preflight": "Map each capability to an enabled tool in this session.",
+    "mode": "parallel",
+    "workers": [
+      {
+        "input": "S1",
+        "tool": "image",
+        "output": "S1-notes",
+        "brief": "Read only this input for the task. Report relevant evidence with region and exact visible detail. Flag gaps and leave the product untouched."
+      },
+      {
+        "input": "S2",
+        "tool": "table",
+        "output": "S2-notes",
+        "brief": "Read only this input for the task. Report relevant evidence with sheet, row key, column and units. Flag gaps and leave the product untouched."
+      }
+    ]
+  },
+  "verification": [
+    "Trace each claim to its input and locator. Preserve conflicts and mark gaps.",
+    "Check the answer against the request and trace factual claims to evidence."
+  ],
+  "gaps": [],
+  "constraints": [],
+  "next_action": "Collect the listed evidence before delivery."
+}

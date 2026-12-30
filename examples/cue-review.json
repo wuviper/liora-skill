@@ -1,0 +1,153 @@
+{
+  "mode": "parallel",
+  "plan": {
+    "host": "generic",
+    "status": "ready",
+    "inputs": [
+      {
+        "source": "declared",
+        "kind": "table",
+        "id": "S1"
+      },
+      {
+        "source": "declared",
+        "kind": "audio",
+        "id": "S2"
+      }
+    ],
+    "observations": [
+      {
+        "input": "S1",
+        "tool": "table",
+        "locate": "sheet, row key, column and units"
+      },
+      {
+        "input": "S2",
+        "tool": "audio",
+        "locate": "time range and exact words or sound"
+      }
+    ],
+    "product": {
+      "action": "inspect",
+      "kind": "text",
+      "tool": "text",
+      "review": "text"
+    },
+    "products": [
+      {
+        "action": "inspect",
+        "kind": "text",
+        "tool": "text",
+        "review": "text"
+      }
+    ],
+    "required_sources": {
+      "audio": 1
+    },
+    "guides": [],
+    "execution": {
+      "preflight": "Map each capability to an enabled tool in this session.",
+      "mode": "parallel",
+      "workers": [
+        {
+          "input": "S1",
+          "tool": "table",
+          "output": "S1-notes",
+          "brief": "Read only this input for the task. Report relevant evidence with sheet, row key, column and units. Flag gaps and leave the product untouched."
+        },
+        {
+          "input": "S2",
+          "tool": "audio",
+          "output": "S2-notes",
+          "brief": "Read only this input for the task. Report relevant evidence with time range and exact words or sound. Flag gaps and leave the product untouched."
+        }
+      ]
+    },
+    "verification": [
+      "Trace each claim to its input and locator. Preserve conflicts and mark gaps.",
+      "Check the answer against the request and trace factual claims to evidence."
+    ],
+    "gaps": [],
+    "constraints": [],
+    "next_action": "Collect the listed evidence before delivery."
+  },
+  "gaps": {},
+  "evidence": {
+    "facts": {
+      "first": {
+        "claims": [
+          {
+            "basis": "observed",
+            "key": "first",
+            "locator": "B2",
+            "origin": "S1",
+            "reviewer": "table reader",
+            "source": "S1",
+            "unit": "ms",
+            "value": 500,
+            "value_type": "number"
+          },
+          {
+            "basis": "observed",
+            "key": "first",
+            "locator": "PCM sample 4000",
+            "origin": "S2",
+            "reviewer": "audio reader",
+            "source": "S2",
+            "unit": "s",
+            "value": "0.5",
+            "value_type": "number"
+          }
+        ],
+        "observed_origins": [
+          "S1",
+          "S2"
+        ]
+      },
+      "last": {
+        "claims": [
+          {
+            "basis": "observed",
+            "key": "last",
+            "locator": "B3",
+            "origin": "S1",
+            "reviewer": "table reader",
+            "source": "S1",
+            "unit": "ms",
+            "value": 1500,
+            "value_type": "number"
+          },
+          {
+            "basis": "observed",
+            "key": "last",
+            "locator": "PCM sample 12000",
+            "origin": "S2",
+            "reviewer": "audio reader",
+            "source": "S2",
+            "unit": "s",
+            "value": "1.5",
+            "value_type": "number"
+          }
+        ],
+        "observed_origins": [
+          "S1",
+          "S2"
+        ]
+      }
+    },
+    "issues": {},
+    "min_origins": 1,
+    "sources": {
+      "S1": {
+        "id": "S1",
+        "kind": "table"
+      },
+      "S2": {
+        "id": "S2",
+        "kind": "audio"
+      }
+    },
+    "status": "supported"
+  },
+  "evidence_complete": true
+}
