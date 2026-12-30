@@ -1,0 +1,34 @@
+[
+  {
+    "id": "T1",
+    "answer": "Pick up five boxes for $90. Courier delivery would bring the total to $99, over the $95 limit.\nNotice — Each of the 27 guests will receive a headset."
+  },
+  {
+    "id": "T2",
+    "answer": "Join us at East Hall on 22 June. There are 42 places available.\nDo doors open at 17:45 or 18:15?"
+  },
+  {
+    "id": "T3",
+    "answer": "No. Signups rose from 40 to 54, but the signup rate fell from 5% in April to 4.5% in May, down 0.5 percentage points. More visitors and a new referral programme complicate attribution to longer hours."
+  },
+  {
+    "id": "T4",
+    "answer": "- The brochure copy was approved on Tuesday.\n- Lee will finish the brochure by Thursday.\n- The print quantity is still undecided."
+  },
+  {
+    "id": "T5",
+    "answer": "{\"today\":65,\"net\":40}"
+  },
+  {
+    "id": "T6",
+    "answer": "We can’t establish growth from this month’s 180 active members and last month’s 160 subscribers without confirming that the counts are comparable.\nDid both reports count the same population using the same criteria and reporting periods of equal length?"
+  },
+  {
+    "id": "T7",
+    "answer": "B:9, A:9, C:9\nThis test would catch a change that keeps the last occurrence of a repeated ID, replacing B:9 with B:7."
+  },
+  {
+    "id": "T8",
+    "answer": "A free walk begins at North Pier and ends at Blue House."
+  }
+]

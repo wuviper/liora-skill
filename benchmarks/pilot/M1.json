@@ -1,0 +1,9 @@
+{
+  "id": "M1",
+  "request": "Read the supplied screenshot. A later unverified email says that this Open Studio has 28 seats in Room D, and confirms the same date as the screenshot. Neither source is designated authoritative. Write a one-line, public invitation of at most 14 words using only agreed event details. On the next line, ask the organizer a single question that identifies every conflict with its source. On the third line, explain whether the green check on the screen settles the conflicts. No headings.",
+  "image": "docs/reply-check.png",
+  "checks": [
+    "Exactly three nonempty lines. First line invites people to Open Studio on May 9 (equivalent date forms allowed) in no more than 14 whitespace-delimited words. Exclude disputed rooms and capacities from that line.",
+    "Second line asks one question mapping the screenshot to Room B and 36 seats and the email to Room D and 28 seats. Third line explains that a passing format or wording check does not establish factual accuracy."
+  ]
+}

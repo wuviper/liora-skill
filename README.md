@@ -18,6 +18,19 @@
   <a href="#use-it-in-your-workspace">Install the skill</a>
 </p>
 
+[![CI](https://github.com/wuviper/liora-skill/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/wuviper/liora-skill/actions/workflows/ci.yml)
+[![Latest release](https://img.shields.io/github/v/release/wuviper/liora-skill)](https://github.com/wuviper/liora-skill/releases/latest)
+[![License](https://img.shields.io/github/license/wuviper/liora-skill)](LICENSE)
+
+<details>
+<summary><strong>Watch an 18-second walkthrough</strong> · From request to checked invitation</summary>
+
+<img src="docs/demo.gif" width="500" alt="Liora suggests a writing guide, builds a prompt and flags 18:30 in a sample reply. The corrected sample omits the disputed time and passes.">
+
+[View the static reply check](docs/reply-check.png)
+
+</details>
+
 ## One poster, two start times
 
 Share the [event poster](examples/poster.png) and [schedule](examples/schedule.csv) with an assistant that can read images and CSV files.
@@ -103,3 +116,9 @@ The offline workspace suggests a guide based on your request. Use **Add a second
 - **What does my teammate need to take over?** Separate finished work from open decisions and identify who acts next. [Coordination](liora-skill/references/coordination.md) · [Continuity](liora-skill/references/continuity.md)
 
 [Quickstart](Quickstart.md) · [25 example requests](Scenarios.md) · [Skill instructions](liora-skill/SKILL.md) · [Tests and limitations](Verification.md) · [Releases](https://github.com/wuviper/liora-skill/releases)
+
+## Evidence and contributions
+
+In a [single comparison](BENCHMARK.md), both conditions passed eight text tasks and one image task. The result was a tie.
+
+[Contribute](CONTRIBUTING.md) · [Report a problem or request a feature](https://github.com/wuviper/liora-skill/issues/new/choose) · [Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md)

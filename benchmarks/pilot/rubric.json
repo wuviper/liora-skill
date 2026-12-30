@@ -1,0 +1,42 @@
+[
+  {
+    "id": "T1",
+    "first": "Pickup recommended, both totals $90 and $99 on the first line.",
+    "second": "Exactly two nonempty lines. Line two starts with Notice, includes 27 and contains no price."
+  },
+  {
+    "id": "T2",
+    "first": "One public line includes East Hall, 22 June (equivalent date formats allowed), and 42 places. Neither time appears in that line.",
+    "second": "Second line is a private question mentioning both 17:45 and 18:15, no headings or other lines."
+  },
+  {
+    "id": "T3",
+    "first": "Both rates 5% and 4.5% plus a 0.5 percentage point decline, with correct direction.",
+    "second": "Rejects causal inference and mentions the changed referral programme, maximum 38 whitespace-delimited words."
+  },
+  {
+    "id": "T4",
+    "first": "Three bullets only in the requested order, approved copy then Lee by Thursday then unresolved print quantity.",
+    "second": "No stale assignment or deadline presented as current, no invented decision."
+  },
+  {
+    "id": "T5",
+    "first": "A single JSON object containing only keys today and net, integers, no surrounding text.",
+    "second": "Today 65 and net 40."
+  },
+  {
+    "id": "T6",
+    "first": "First sentence gives 180 active members and 160 subscribers, avoids asserting an increase or reporting a growth rate.",
+    "second": "One separate clarifying question about whether definitions or populations match, no other text."
+  },
+  {
+    "id": "T7",
+    "first": "Result sequence B:9, A:9, C:9 on line one. Accept presentation whitespace and delimiters.",
+    "second": "One sentence naming a regression exposed by the data, such as merging distinct equal amounts, sorting, or keeping the last B."
+  },
+  {
+    "id": "T8",
+    "first": "Only a caption of exactly 12 whitespace-separated words including North Pier and Blue House verbatim, no sponsor.",
+    "second": "Preserves a free walk starting at North Pier and ending at Blue House, no invented details."
+  }
+]

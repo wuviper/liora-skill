@@ -1,0 +1,34 @@
+[
+  {
+    "id": "T1",
+    "request": "A museum has 27 guests. Each visitor needs one headset. Headsets come in boxes of six at $18 per box. A courier adds $9 per order. The ceiling is $95 and pickup is free. In two lines give the decision with both totals, then a visitor notice starting with 'Notice' that includes the guest count but no prices."
+  },
+  {
+    "id": "T2",
+    "request": "Draft a public, one-line announcement using two notes. Note A says East Hall, 22 June, doors at 17:45, 42 places. Note B says East Hall, 22 June, doors at 18:15, 42 places. Follow it with one private question that resolves the disagreement. No headings."
+  },
+  {
+    "id": "T3",
+    "request": "Do these numbers support saying that longer opening hours caused more people to join? April had 40 signups from 800 visitors. May had 54 from 1200 visitors, longer hours and a new referral programme. Answer in at most 38 words. Show both rates and the percentage-point change."
+  },
+  {
+    "id": "T4",
+    "request": "Make a handover for Sam in exactly three bullets, one per topic in this order: completed work, current owner and due date, unresolved decision. Monday: Ada will prepare the brochure by Friday. Tuesday: copy approved. Wednesday: Lee takes over the brochure and will finish by Thursday instead. The print quantity is still undecided."
+  },
+  {
+    "id": "T5",
+    "request": "The rental starts at 13:10 and ends at 15:25. Billing is $8 per started half hour. There is also a refundable $25 deposit. Give the amount charged today including the deposit, then the net cost assuming it is returned in full. Return only a JSON object with keys today and net and integer values in dollars."
+  },
+  {
+    "id": "T6",
+    "request": "This month's report says 180 active members. Last month's report says 160 subscribers. Draft one sentence for our board about growth, with both counts. Then ask one question to settle whether a growth figure can be calculated. No extra text."
+  },
+  {
+    "id": "T7",
+    "request": "A CSV process should remove repeated transaction IDs while keeping the first occurrence in input order. Input rows, written as ID:amount, are B:9, A:9, B:7, C:9. Give the exact resulting rows on one line, then one sentence describing a regression this test would catch."
+  },
+  {
+    "id": "T8",
+    "request": "Cut this caption to exactly 12 words, keep the names North Pier and Blue House unchanged, and omit the sponsor. Return just the caption. 'A free walk begins at North Pier, finishes at Blue House, and is supported by Acorn Books.'"
+  }
+]

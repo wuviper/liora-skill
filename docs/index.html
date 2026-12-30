@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>liora-skill · Ask naturally. Get work done right.</title>
+<meta name="description" content="Turn a request into an English prompt for your assistant. Try a guide and check a draft in your browser.">
+<link rel="canonical" href="https://wuviper.github.io/liora-skill/">
+<meta property="og:url" content="https://wuviper.github.io/liora-skill/">
+<meta property="og:title" content="liora-skill · Ask naturally. Get work done right.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://wuviper.github.io/liora-skill/liora-social.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://wuviper.github.io/liora-skill/liora-social.png">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+<script defer src="try.js"></script>
+</head>
+<body>
+<header><a class="brand" href="./"><img src="icon.png" width="52" height="52" alt="">liora-skill</a>
+<nav><a href="https://github.com/wuviper/liora-skill/blob/main/Platforms.md">Install</a>
+<a href="https://github.com/wuviper/liora-skill">GitHub ↗</a></nav></header>
+<main>
+<section class="intro">
+<small>11 GUIDES &nbsp; / &nbsp; ANY CHAT</small>
+<h1>Ask naturally.<br>Get work<br>done <em>right.</em></h1>
+<p>Write an invitation, compare costs or fix a bug. Liora turns your request into a prompt with checks your assistant can follow.</p>
+<a class="primary" href="workspace.html">Open workspace →</a>
+<a download="liora-skill.html" href="workspace.html">Download offline</a>
+<p class="note">No installation needed. Your text stays in this browser. Review the English prompt before sharing it. Your assistant writes the answer.</p>
+</section>
+<section id="demo" aria-label="Interactive example">
+<div class="row"><small>TRY IT HERE</small><span>Open Studio</span></div>
+<fieldset disabled>
+<label for="task">What do you need?</label>
+<textarea id="task" rows="3" spellcheck="false">Write a two-line invitation for Open Studio on May 9. Include Room B and 36 seats. Leave out the unconfirmed time.</textarea>
+<div id="guide" role="status"></div>
+<details><summary>View generated prompt</summary>
+<textarea aria-label="Generated prompt" id="prompt" readonly rows="6"></textarea>
+<button id="copy">Copy prompt</button> <span id="status" role="status"></span></details>
+<hr>
+<label for="answer">Check a reply</label>
+<p class="note">Two lines · Include Room B and 36 · Avoid 18:30 and 19:00</p>
+<div class="samples"><button id="draft">Try sample reply</button><button id="revision">Try corrected sample</button></div>
+<textarea id="answer" rows="2" spellcheck="false" placeholder="Or paste an invitation here"></textarea>
+<div role="status" id="result"></div>
+</fieldset>
+<p class="note">These samples are prewritten. Check facts separately against the <a href="https://github.com/wuviper/liora-skill/blob/main/examples/poster.png">poster</a> and <a href="https://github.com/wuviper/liora-skill/blob/main/examples/schedule.csv">schedule</a>.</p>
+<iframe hidden title="Local workspace" src="workspace.html"></iframe>
+</section>
+</main>
+<footer><span>For your own limits and files, <a href="workspace.html">use the full workspace</a>.</span>
+<nav><a href="https://github.com/wuviper/liora-skill/blob/main/Scenarios.md">25 examples</a>
+<a href="https://github.com/wuviper/liora-skill/blob/main/BENCHMARK.md">Pilot results</a>
+<a href="https://github.com/wuviper/liora-skill/blob/main/LICENSE">MIT</a></nav></footer>
+</body></html>
