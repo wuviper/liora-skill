@@ -7,7 +7,7 @@ import sys
 import wave
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE.parent / "liora" / "scripts"))
+sys.path.insert(0, str(HERE.parent / "liora-skill" / "scripts"))
 from review_team import collect
 
 

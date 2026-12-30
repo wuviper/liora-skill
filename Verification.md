@@ -1,4 +1,4 @@
-# Liora 1.0.0 verification
+# liora-skill 1.0.1 verification
 
 These checks cover the files in the complete kit. Use them to verify your copy or investigate an unexpected guide suggestion.
 
@@ -28,28 +28,28 @@ Run the commands from the extracted kit. Use Python 3.8 or later. The optional m
 
 ```sh
 python3 -B -m unittest discover -s tests -v
-python3 -B tests/test_planning.py liora/scripts
+python3 -B tests/test_planning.py liora-skill/scripts
 python3 -B examples/check_cues.py
-python3 -B liora/scripts/check_set.py examples/mixed-checks.json --probe gstreamer
+python3 -B liora-skill/scripts/check_set.py examples/mixed-checks.json --probe gstreamer
 ```
 
 The two following checks deliberately return 1. Inspect unresolved time claims in the first and unknown media properties in the second.
 
 ```sh
-python3 -B liora/scripts/reconcile.py --min-origins 2 examples/S1-notes.json examples/S2-notes.json
-python3 -B liora/scripts/check_set.py examples/mixed-checks.json
+python3 -B liora-skill/scripts/reconcile.py --min-origins 2 examples/S1-notes.json examples/S2-notes.json
+python3 -B liora-skill/scripts/check_set.py examples/mixed-checks.json
 ```
 
 Browser checks use a temporary profile and a local debugging connection. The supplied harness expects Chrome at `/usr/bin/google-chrome` and Node with built-in WebSocket support.
 
 ```sh
 work=$(mktemp -d)
-node tests/browser/test-ui.mjs "$PWD/Liora.html" "$work"
-node tests/browser/verify-ui.mjs "$PWD/Liora.html" "$work"
+node tests/browser/test-ui.mjs "$PWD/liora-skill.html" "$work"
+node tests/browser/verify-ui.mjs "$PWD/liora-skill.html" "$work"
 for group in regression holdout transfer sealed-a sealed-b targeted blind-general blind-pairs
 do
   source_file="tests/browser/$group.json"
-  node tests/browser/perf.mjs "$PWD/Liora.html" "$work" "$work/$group.json" "$source_file"
+  node tests/browser/perf.mjs "$PWD/liora-skill.html" "$work" "$work/$group.json" "$source_file"
   python3 -B tests/browser/compare.py "$work/$group.json" "$source_file"
 done
 ```

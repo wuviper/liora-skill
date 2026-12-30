@@ -7,7 +7,7 @@ import unittest
 
 
 ROOT = Path(__file__).resolve().parents[1]
-SCRIPT = ROOT / "liora/scripts/reconcile.py"
+SCRIPT = ROOT / "liora-skill/scripts/reconcile.py"
 
 
 def part(value, reviewer="reader", **extras):

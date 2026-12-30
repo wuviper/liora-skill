@@ -8,7 +8,7 @@ import tempfile
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
-SCRIPT = ROOT / "liora/scripts/suggest.py"
+SCRIPT = ROOT / "liora-skill/scripts/suggest.py"
 SPEC = importlib.util.spec_from_file_location("suggest", SCRIPT)
 suggest = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(suggest)
@@ -70,15 +70,15 @@ class GuideTest(unittest.TestCase):
             self.assertEqual(json.loads(res.stdout)["guides"][:1], ["production"])
 
     def test_model_matches_page_and_references(self):
-        model = json.loads((ROOT / "liora/assets/guide-model.json").read_text())
-        line = next(s for s in (ROOT / "Liora.html").read_text().splitlines()
+        model = json.loads((ROOT / "liora-skill/assets/guide-model.json").read_text())
+        line = next(s for s in (ROOT / "liora-skill.html").read_text().splitlines()
                     if s.startswith("const guideModel="))
         other = json.loads(line.split("=", 1)[1][:-1])
         self.assertEqual(model, other)
         self.assertEqual(list(other["patterns"]), self.router.labels)
         self.assertEqual(len(self.router.labels), 11)
         for label in self.router.labels:
-            self.assertTrue((ROOT / "liora/references" / (label + ".md")).is_file())
+            self.assertTrue((ROOT / "liora-skill/references" / (label + ".md")).is_file())
         for row in self.router.weights.values():
             self.assertEqual(len(row), len(self.router.labels))
             self.assertTrue(all(isinstance(x, int) for x in row))

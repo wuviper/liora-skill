@@ -1,4 +1,4 @@
-"""Rank Liora guides locally from a short English description on stdin."""
+"""Rank liora-skill guides locally from a short English description on stdin."""
 from functools import lru_cache
 import json
 from pathlib import Path

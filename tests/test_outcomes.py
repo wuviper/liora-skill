@@ -5,7 +5,7 @@ from pathlib import Path
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
-SPEC = importlib.util.spec_from_file_location("liora_selection", ROOT / "liora/scripts/suggest.py")
+SPEC = importlib.util.spec_from_file_location("liora-skill_selection", ROOT / "liora-skill/scripts/suggest.py")
 module = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(module)
 
@@ -46,11 +46,11 @@ class Outcomes(unittest.TestCase):
     def test_limits_and_manual_help(self):
         for vague in ["Can you help me?", "I have a question.", "Hello!"]:
             self.assertEqual(self.router.rank(vague), [])
-        data = (ROOT / "Liora.html").read_text()
+        data = (ROOT / "liora-skill.html").read_text()
         line = next(line for line in data.splitlines() if line.startswith("const guides="))
         guides = json.loads(line.split("=",1)[1][:-1])
         for label in self.router.labels:
-            body = (ROOT / "liora/references" / (label + ".md")).read_text()
+            body = (ROOT / "liora-skill/references" / (label + ".md")).read_text()
             self.assertEqual(body.strip(), guides[label])
         self.assertIn("originally approved", guides["continuity"])
         self.assertIn("opening camera angle", guides["production"])

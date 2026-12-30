@@ -107,7 +107,7 @@ try {
  }.toString()+')()');
  assert.ok(mixed);
  console.log('PASS. One guide, alternative switch, manual reset, retention and abstention.');
- const imageBytes=(name)=>fs.readFileSync(path.join(path.dirname(html),'liora/assets/liora-'+name+'.png')).toString('base64');
+ const imageBytes=(name)=>fs.readFileSync(path.join(path.dirname(html),'liora-skill/assets/liora-skill-'+name+'.png')).toString('base64');
  const iconDigest=await js("document.querySelector('link[rel=icon]').getAttribute('href')");
  assert.ok(iconDigest==='data:image/png;base64,'+imageBytes("icon"));
  const expectedHTML=fs.readFileSync(html,'utf8');
@@ -124,7 +124,7 @@ try {
      }).toString()+')()');
      assert.ok(state.src==='data:image/png;base64,'+imageBytes('for-'+scheme),'wrong logo asset');
      assert.ok(state.fits && state.visible && state.width>=120 && Math.abs(state.width/state.height-3)<0.02);
-     assert.equal(state.alt,'Liora');assert.equal(state.bg,scheme==='dark'?'rgb(14, 40, 41)':'rgba(0, 0, 0, 0)');
+     assert.equal(state.alt,'liora-skill');assert.equal(state.bg,scheme==='dark'?'rgb(14, 40, 41)':'rgba(0, 0, 0, 0)');
      if([320,390,1200].includes(width)){
        const shot=await call('Page.captureScreenshot',{format:'png',clip:{x:0,y:0,width,height:width===320?195:Math.min(height,680),scale:1}});
        fs.writeFileSync(path.join(tmp,scheme+'-'+width+'.png'),Buffer.from(shot.data,'base64'));
@@ -135,10 +135,10 @@ try {
  assert.equal(await js("document.images.length"),1);
  assert.ok(await js("!skill.includes('<img') && !skill.includes('assets/') && !skill.includes('data:image')"));
  console.log('PASS. Header only, matching favicon and clean prompt.');
- const body=fs.readFileSync(path.join(path.dirname(html),'liora','SKILL.md'),'utf8').replace(/^---\n[\s\S]*?\n---\n\n/,'').trim();
+ const body=fs.readFileSync(path.join(path.dirname(html),'liora-skill','SKILL.md'),'utf8').replace(/^---\n[\s\S]*?\n---\n\n/,'').trim();
  assert.ok(body.includes('Start at the finish'));assert.ok((await js("skill")).includes('Start at the finish'));
  const mapped=await js("guides"); assert.equal(Object.keys(mapped).length,11);
- for(const [name,part] of Object.entries(mapped))assert.equal(part,fs.readFileSync(path.join(path.dirname(html),'liora','references',name+'.md'),'utf8').trim());
+ for(const [name,part] of Object.entries(mapped))assert.equal(part,fs.readFileSync(path.join(path.dirname(html),'liora-skill','references',name+'.md'),'utf8').trim());
  
  for(const [width,height] of [[320,780],[390,844],[768,920],[1200,860]]){
   await call('Emulation.setDeviceMetricsOverride',{width,height,deviceScaleFactor:1,mobile:width<500});

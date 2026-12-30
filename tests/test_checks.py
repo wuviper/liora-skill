@@ -7,7 +7,7 @@ import tempfile
 import unittest
 import zipfile
 
-CHECKER = Path(__file__).resolve().parents[1] / "liora" / "scripts" / "check.py"
+CHECKER = Path(__file__).resolve().parents[1] / "liora-skill" / "scripts" / "check.py"
 
 
 class CheckFiles(unittest.TestCase):

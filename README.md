@@ -1,56 +1,75 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="liora/assets/liora-for-dark.png">
-  <img src="liora/assets/liora-for-light.png" width="224" alt="Liora">
-</picture>
+<p align="center">
+  <img src="docs/overview.png" width="100%" alt="liora-skill — Give your assistant a way to check its work.">
+</p>
 
-# Liora 1.0.0
+<p align="center">
+  <a href="https://github.com/wuviper/liora-skill/releases/download/v1.0.1/liora-skill-1.0.1.zip"><strong>Get the skill</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/wuviper/liora-skill/releases/download/v1.0.1/liora-skill-1.0.1.html"><strong>Offline HTML</strong></a> &nbsp;·&nbsp;
+  <a href="Quickstart.md">Quickstart</a>
+</p>
 
-**Give your assistant a task and a way to check the result.**
+**liora-skill** gives your assistant 11 practical guides for checking its work. Flag conflicting sources before publishing a draft, check a plan against a budget, or turn a bug report into a repeatable test.
 
-Liora is an English-language skill for everyday decisions, writing, research, data, code and creative work. Describe what you want to receive. Liora helps your assistant choose relevant checks, keep track of constraints and flag anything it could not verify.
+Use it in [Codex, Claude Code, Gemini CLI or Grok Build](Platforms.md), or build an English prompt in your browser for any chat.
 
-[Quickstart](Quickstart.md) · [25 example requests](Scenarios.md) · [Project setup](Platforms.md) · [Release notes](RELEASE.md)
+## Try it in one minute
 
-## Try it on a real decision
+1. [Download the offline workspace](https://github.com/wuviper/liora-skill/releases/download/v1.0.1/liora-skill-1.0.1.html) and open the HTML file in your browser. No installation required.
+2. Paste this request into **Build a prompt**. Select **Copy prompt** and send it to your assistant.
+3. Paste the answer into **Check a reply** to test any length and wording limits you set.
 
-You are about to send an invitation. The poster and schedule disagree.
+> Our class picnic has a $60 budget. Lunch boxes cost $4 each, delivery costs $8 per order, and pickup is free. Two more students just joined the original 12. Which option fits? Show the math, then write a two-sentence note for families without mentioning the budget.
 
-> Compare the poster and schedule. Draft one sentence I can send to guests now. Keep disputed details out of the invitation and give me a separate note about anything I need to confirm.
+**What to look for** — Pickup costs **$56** for 14 students. Delivery costs **$64**. The family note should reflect the new head count and keep the budget private.
 
-Use the sample [poster](examples/poster.png) and [schedule](examples/schedule.csv). A useful answer separates the two audiences.
+## One poster, two start times
 
-**For guests**
+The [event poster](examples/poster.png) and [schedule](examples/schedule.csv) agree on the room and capacity. They disagree on the start time. Ask your assistant to draft a two-line invitation using confirmed details and flag any conflicts separately.
 
-> Join us for Open Studio on Saturday, May 9, in Room B, with space for 36 people.
+| Ready for guests | Private note for the organizer |
+| --- | --- |
+| Join us for Open Studio on Saturday, May 9.<br>Room B has space for 36 guests. | Confirm the start time before sending a reminder. The poster says **18:30**. The schedule says **19:00** in cell D2. |
 
-**For the organizer**
+The browser checker verifies the invitation fits two lines and 20 words, includes `Room B` and `36`, and omits both disputed times. The source comparison happens in your assistant.
 
-> Confirm the start time before sending a reminder. The poster says 18:30. The schedule lists 19:00 in cell D2. Both sources agree on 36 seats.
+![The offline reply checker reports 16 words on two lines and all selected checks passed.](docs/reply-check.png)
 
-## Start in a browser or a workspace
+<details>
+<summary><strong>Reproduce the conflict locally with Python</strong></summary>
 
-- **Browser** — Open [Liora.html](Liora.html) locally. Enter your task, choose any limits, then copy the prompt into your preferred chat. Attach the originals there if needed. Paste the reply back to check length, line count and required wording.
-- **Workspace** — Keep the [liora](liora/SKILL.md) folder together. Follow the [setup guide](Platforms.md) for your client. Where named skills are available, ask your assistant to use Liora.
-- **Command line** — Try the [local checks](liora/references/checks.md) with Python 3.8 or later. The [quickstart](Quickstart.md) includes runnable examples and explains the expected results.
+Download the [complete kit](https://github.com/wuviper/liora-skill/releases/download/v1.0.1/liora-skill-1.0.1-full.zip). From its root, run this command with Python 3.8 or later.
 
-## Eleven guides
+```sh
+python3 -B liora-skill/scripts/reconcile.py examples/S1-notes.json examples/S2-notes.json
+```
 
-| You want to… | Guide | What to check |
+The command compares two supplied review records. Expect `value_conflict` on `start_local` and exit status `1`. Both records support **36 seats**. See [review reconciliation](liora-skill/references/reconcile.md) for the output format.
+
+</details>
+
+## Use it in your workspace
+
+Download the [project layouts](https://github.com/wuviper/liora-skill/releases/download/v1.0.1/liora-skill-1.0.1-platforms.zip), then extract the inner archive for your client at the project root. Keep the skill folder intact. Check [setup and permissions](Platforms.md) before enabling it.
+
+| Client | Project folder | How to start |
 | --- | --- | --- |
-| Pick an option or plan a day | [Decisions](liora/references/decisions.md) | Costs, deadlines and workable alternatives |
-| Write, revise or explain | [Communication](liora/references/communication.md) | Audience, tone and exact limits |
-| Check a claim | [Evidence](liora/references/evidence.md) | Sources, dates, exceptions and gaps |
-| Understand a table | [Analysis](liora/references/analysis.md) | Units, missing values and totals |
-| Make a document or visual | [Delivery](liora/references/delivery.md) | Layout, file properties and actual export |
-| Fix or review code | [Engineering](liora/references/engineering.md) | A reproducible failure and nearby behavior |
-| Coordinate a project | [Coordination](liora/references/coordination.md) | Dependencies, owners and handoffs |
-| Compare alternatives fairly | [Experiments](liora/references/experiments.md) | Matched conditions, failures and uncertainty |
-| Test a change or migration | [Verification](liora/references/verification.md) | Independent expectations and faulty inputs |
-| Resume work or combine reviews | [Continuity](liora/references/continuity.md) | Decisions, corrections and unresolved points |
-| Plan or review video, audio or interaction | [Production](liora/references/production.md) | Timing, transitions, playback and recovery |
+| Codex | `.agents/skills/liora-skill/` | `$liora-skill` followed by your request |
+| Claude Code | `.claude/skills/liora-skill/` | `/liora-skill` followed by your request |
+| Gemini CLI | `.gemini/skills/liora-skill/` | Check `/skills list`, then ask to use `liora-skill` |
+| Grok Build CLI | `.grok/skills/liora-skill/` | Confirm discovery, then ask to use `liora-skill` |
 
-## What stays local
+## Explore the 11 guides
 
-The offline page builds prompts and checks replies in your browser. It does not upload files or generate answers. Review the prompt before sharing it with another service. Your assistant's tools and permissions determine which files it can read, create or verify.
+Start with the result you need. In the offline workspace, **Add a second check** lets you pair two concerns, such as writing an announcement and verifying its numbers.
 
-For mixed inputs, see [working with media](liora/references/multimodal.md). For the scope of the release checks, see [verification](Verification.md).
+| Goal | Guides |
+| --- | --- |
+| Choose a plan or explain it clearly | [Decisions](liora-skill/references/decisions.md) · [Communication](liora-skill/references/communication.md) |
+| Check facts, numbers or comparisons | [Evidence](liora-skill/references/evidence.md) · [Analysis](liora-skill/references/analysis.md) · [Experiments](liora-skill/references/experiments.md) |
+| Create and review files or media | [Delivery](liora-skill/references/delivery.md) · [Production](liora-skill/references/production.md) |
+| Fix code and test the change | [Engineering](liora-skill/references/engineering.md) · [Verification](liora-skill/references/verification.md) |
+| Hand off a project or resume work | [Coordination](liora-skill/references/coordination.md) · [Continuity](liora-skill/references/continuity.md) |
+
+**Privacy** — The offline page builds prompts and checks replies on your device. It never uploads your files. Review the prompt before sharing it. Attach originals in your chat only when needed. Your assistant’s tools and permissions determine what it can inspect or create.
+
+[25 example requests](Scenarios.md) · [Skill instructions](liora-skill/SKILL.md) · [Mixed media](liora-skill/references/multimodal.md) · [Tests and limitations](Verification.md) · [Releases](https://github.com/wuviper/liora-skill/releases)

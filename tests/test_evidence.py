@@ -5,7 +5,7 @@ import subprocess
 import sys
 import unittest
 
-CODE = Path(__file__).resolve().parents[1] / "liora/scripts"
+CODE = Path(__file__).resolve().parents[1] / "liora-skill/scripts"
 sys.path.insert(0, str(CODE))
 import reconcile
 import review_team

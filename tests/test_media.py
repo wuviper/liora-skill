@@ -13,7 +13,7 @@ import wave
 import zipfile
 import zlib
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "liora" / "scripts"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "liora-skill" / "scripts"))
 import media
 
 

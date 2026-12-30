@@ -5,7 +5,7 @@ import subprocess
 import sys
 import unittest
 
-SCRIPTS = Path(__file__).resolve().parents[1] / "liora/scripts"
+SCRIPTS = Path(__file__).resolve().parents[1] / "liora-skill/scripts"
 COMPARE = __name__ == "__main__" and len(sys.argv) == 2 and not sys.argv[1].startswith("-")
 if COMPARE:
     SCRIPTS = Path(sys.argv.pop()).resolve()

@@ -10,7 +10,7 @@ import unittest
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
-SCRIPT = ROOT / "liora" / "scripts" / "check_set.py"
+SCRIPT = ROOT / "liora-skill" / "scripts" / "check_set.py"
 
 
 class MixedChecks(unittest.TestCase):

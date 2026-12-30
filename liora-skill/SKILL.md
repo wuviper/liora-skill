@@ -1,11 +1,11 @@
 ---
-name: liora
-description: "Use Liora for practical decisions, writing, research, analysis, plans, designs, code or files in English. Especially useful for conflicting evidence, mixed media, changes, independent reviews and multiple deliverables. Skip casual chat and use dedicated tools for specialist work."
+name: liora-skill
+description: "Use liora-skill for practical decisions, writing, research, analysis, plans, designs, code or files in English. Especially useful for conflicting evidence, mixed media, changes, independent reviews and multiple deliverables. Skip casual chat and use dedicated tools for specialist work."
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
-# <img src="./assets/liora-icon.png" width="40" height="40" align="center" alt=""> Liora
+# <img src="./assets/liora-skill-icon.png" width="40" height="40" align="center" alt=""> liora-skill
 
 ## Start at the finish
 

@@ -7,14 +7,14 @@ import unittest
 from unittest.mock import patch
 
 root = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(root / "liora" / "scripts"))
+sys.path.insert(0, str(root / "liora-skill" / "scripts"))
 import suggest
 
 
 class IndexTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        model = json.loads((root / "liora/assets/guide-model.json").read_text(encoding="utf-8"))
+        model = json.loads((root / "liora-skill/assets/guide-model.json").read_text(encoding="utf-8"))
         cls.fast = suggest.Router()
         cls.full = suggest.Router(model)
 

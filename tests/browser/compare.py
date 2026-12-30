@@ -4,7 +4,7 @@ from pathlib import Path
 import sys
 
 root = Path(__file__).resolve().parent
-sys.path.insert(0, str(root.parents[1] / "liora" / "scripts"))
+sys.path.insert(0, str(root.parents[1] / "liora-skill" / "scripts"))
 from suggest import Router
 
 file = Path(sys.argv[2]) if len(sys.argv) > 2 else root / "regression.json"

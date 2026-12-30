@@ -9,7 +9,7 @@ import unittest
 
 KIT = Path(__file__).resolve().parents[1]
 EX = KIT / "examples"
-CODE = KIT / "liora" / "scripts"
+CODE = KIT / "liora-skill" / "scripts"
 sys.path[:0] = [str(CODE), str(EX)]
 import check_cues
 import review_team

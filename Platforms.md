@@ -1,13 +1,13 @@
-# Liora 1.0.0 for project workspaces
+# liora-skill 1.0.1 for project workspaces
 
-Use the standalone `Liora.html` for a copy-and-paste workflow without installation. The complete kit includes examples and tests. For direct use, keep the `liora` skill folder intact. Each project archive in the optional platform bundle contains the same skill with a different project path. Downloading an archive alone changes no settings.
+Use the standalone `liora-skill.html` for a copy-and-paste workflow without installation. The complete kit includes examples and tests. For direct use, keep the `liora-skill` skill folder intact. Each project archive in the optional platform bundle contains the same skill with a different project path. Downloading an archive alone changes no settings.
 
 | Project archive | Workspace and entry | Invocation |
 | --- | --- | --- |
-| `codex-project.zip` | [Codex](https://developers.openai.com/codex/skills/) • `.agents/skills/liora/SKILL.md` | Select Liora or use `$liora`. |
-| `claude-code-project.zip` | [Claude Code](https://code.claude.com/docs/en/skills) • `.claude/skills/liora/SKILL.md` | Try `/liora` with the task. |
-| `gemini-cli-project.zip` | [Gemini CLI](https://geminicli.com/docs/cli/skills/) • `.gemini/skills/liora/SKILL.md` | Check `/skills list` and ask to use Liora. |
-| `grok-build-cli-project.zip` | [Grok Build terminal](https://docs.grok.com/build/agents-window/skills) • `.grok/skills/liora/SKILL.md` | Confirm discovery and ask to use Liora. |
+| `codex-project.zip` | [Codex](https://developers.openai.com/codex/skills/) • `.agents/skills/liora-skill/SKILL.md` | Select liora-skill or use `$liora-skill`. |
+| `claude-code-project.zip` | [Claude Code](https://code.claude.com/docs/en/skills) • `.claude/skills/liora-skill/SKILL.md` | Try `/liora-skill` with the task. |
+| `gemini-cli-project.zip` | [Gemini CLI](https://geminicli.com/docs/cli/skills/) • `.gemini/skills/liora-skill/SKILL.md` | Check `/skills list` and ask to use liora-skill. |
+| `grok-build-cli-project.zip` | [Grok Build terminal](https://docs.grok.com/build/agents-window/skills) • `.grok/skills/liora-skill/SKILL.md` | Confirm discovery and ask to use liora-skill. |
 
 For the Grok Build agents window use the shared `.agents/skills/` layout in `codex-project.zip`. Some hosts recognize more than one directory. Avoid duplicate copies within one project. Use the folder layout only in a project where you intend to enable the skill. Inspect the archive before extraction. Keep any existing local modifications.
 

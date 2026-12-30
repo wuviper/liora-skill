@@ -5,7 +5,7 @@ Use this offline check when several reviewers or media describe the same facts. 
 From the kit root, run the example with Python 3.8 or later.
 
 ```sh
-python3 liora/scripts/reconcile.py examples/review.json
+python3 liora-skill/scripts/reconcile.py examples/review.json
 ```
 
 The example returns 1. Two records disagree about the seal and the mass has no evidence. The width agrees after conversion. The image crop and its original count once. The first beep agrees after adjusting the recorder clock.
@@ -42,10 +42,10 @@ Convert only within the groups mm/cm/m/km, ms/s/min and mg/g/kg. Other units mus
 ## Merge and follow up
 
 ```sh
-python3 liora/scripts/reconcile.py first.json second.json > report.json
+python3 liora-skill/scripts/reconcile.py first.json second.json > report.json
 ```
 
-For corroboration, run `python3 liora/scripts/reconcile.py --min-origins 2 first.json second.json`. The same positive integer option is available as `min_origins=2` on `merge` and `review_team.collect`. The default is 1. Each key needs that many distinct declared origins with located direct observations. Repeated claims, reviewers of the same original, and declared copies cannot increase coverage. Inferences remain visible for conflict checks.
+For corroboration, run `python3 liora-skill/scripts/reconcile.py --min-origins 2 first.json second.json`. The same positive integer option is available as `min_origins=2` on `merge` and `review_team.collect`. The default is 1. Each key needs that many distinct declared origins with located direct observations. Repeated claims, reviewers of the same original, and declared copies cannot increase coverage. Inferences remain visible for conflict checks.
 
 Inspect the exit code before relying on the report.
 

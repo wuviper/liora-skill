@@ -8,7 +8,7 @@ from tempfile import TemporaryDirectory
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
-TOOLS = ROOT / "liora" / "scripts"
+TOOLS = ROOT / "liora-skill" / "scripts"
 
 
 class BatchTests(unittest.TestCase):

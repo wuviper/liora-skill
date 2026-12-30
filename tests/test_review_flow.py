@@ -5,7 +5,7 @@ import subprocess
 import sys
 import unittest
 
-scripts = Path(__file__).resolve().parents[1] / "liora/scripts"
+scripts = Path(__file__).resolve().parents[1] / "liora-skill/scripts"
 sys.path.insert(0, str(scripts))
 import suggest
 import workflow

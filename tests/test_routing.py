@@ -5,7 +5,7 @@ import sys
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "liora/scripts"))
+sys.path.insert(0, str(ROOT / "liora-skill/scripts"))
 try:
     import suggest
 finally:
@@ -20,7 +20,7 @@ class OutcomeRouting(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.fast = suggest.Router()
-        path = ROOT / "liora/assets/guide-model.json"
+        path = ROOT / "liora-skill/assets/guide-model.json"
         cls.scan = suggest.Router(json.loads(path.read_text(encoding="utf-8")))
 
     def test_regression_first_choice(self):
@@ -54,7 +54,7 @@ class OutcomeRouting(unittest.TestCase):
     def test_advice_boundary(self):
         row = "I only want you to reflect back what I said. Please do not advise."
         self.assertEqual(self.fast.rank(row)[:1], ["evidence"])
-        page = (ROOT / "Liora.html").read_text(encoding="utf-8")
+        page = (ROOT / "liora-skill.html").read_text(encoding="utf-8")
         self.assertIn("stop before advice, diagnosis or questions", page)
 
 

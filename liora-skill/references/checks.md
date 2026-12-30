@@ -37,9 +37,9 @@ Use the sample in the kit's examples folder to try it. The list accepts 1 to 256
 Run these from the kit root. The first command uses Python alone. Choose either of the other commands only for trusted local files. Each enables the named media reader and `pdfinfo` for PDFs. The manifest cannot select tools.
 
 ```sh
-python3 liora/scripts/check_set.py examples/mixed-checks.json
-python3 liora/scripts/check_set.py examples/mixed-checks.json --probe gstreamer
-python3 liora/scripts/check_set.py examples/mixed-checks.json --probe ffprobe
+python3 liora-skill/scripts/check_set.py examples/mixed-checks.json
+python3 liora-skill/scripts/check_set.py examples/mixed-checks.json --probe gstreamer
+python3 liora-skill/scripts/check_set.py examples/mixed-checks.json --probe ffprobe
 ```
 
 The sample passes six of eight checks by default. PDF page count and WebM streams remain unverified. Missing tools or codecs can leave requested facts unverified or cause parsing to fail. Either outcome sets that entry's `ok` to false and the batch exit code to 1. Later entries still run. Review `checks`, `warnings` and `evidence` for details.
