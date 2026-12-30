@@ -11,7 +11,9 @@
 
 ## [1.0.1](https://github.com/wuviper/liora-skill/releases/tag/v1.0.1) · 30 December 2026
 
-Aligned the skill folder, workspace and shortcuts under liora-skill. Added a visual quickstart and a worked invitation example. See the [download guide](RELEASE.md).
+Aligned the skill folder, workspace and shortcuts under liora-skill. Added a visual quickstart and a worked invitation example. See the [download guide](https://github.com/wuviper/liora-skill/blob/v1.0.1/RELEASE.md).
+
+Version 1.0.1 downloads · [Standalone](https://github.com/wuviper/liora-skill/releases/download/v1.0.1/liora-skill-1.0.1.zip) · [Complete kit](https://github.com/wuviper/liora-skill/releases/download/v1.0.1/liora-skill-1.0.1-full.zip) · [Project layouts](https://github.com/wuviper/liora-skill/releases/download/v1.0.1/liora-skill-1.0.1-platforms.zip) · [Offline page](https://github.com/wuviper/liora-skill/releases/download/v1.0.1/liora-skill-1.0.1.html)
 
 ## [1.0.0](https://github.com/wuviper/liora-skill/releases/tag/v1.0.0) · 30 December 2026
 

@@ -17,6 +17,12 @@ jobs:
           python-version: '3.12'
       - name: Check Node.js for local routing and browser tests
         run: node -e "if (Number(process.versions.node.split('.')[0]) < 22) process.exit(1)"
+      - name: Install PDF and media probes
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends poppler-utils gstreamer1.0-plugins-base-apps gstreamer1.0-plugins-good
+          command -v pdfinfo
+          command -v gst-discoverer-1.0
       - name: Skill tests and planning scenarios
         run: |
           python3 -B -m unittest discover -s tests -v

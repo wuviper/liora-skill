@@ -28,7 +28,7 @@ All 1,342 inputs are development regression cases. The 45 earlier misses informe
 
 Use Node.js 18 or newer on PATH alongside Python for automatic selection. Run the browser harness with Node.js 22 or newer. The local selector includes [model notes and prerequisites](liora-skill/references/selection.md).
 
-Run the commands from the extracted kit. Use Python 3.8 or later. The optional media checks need GStreamer and pdfinfo. Only run external probes on trusted files.
+Run the commands from the extracted kit. Use Python 3.8 or later. The full test suite needs pdfinfo for the PDF audit and GStreamer for media discovery. On Ubuntu install `poppler-utils`, `gstreamer1.0-plugins-base-apps` and `gstreamer1.0-plugins-good`. Only run external probes on trusted files.
 
 ```sh
 python3 -B -m unittest discover -s tests -v
