@@ -11,15 +11,20 @@ window.addEventListener('load', () => {
     workspace(id).value = value;
     workspace(id).dispatchEvent(new Event('input'));
   }
+  const example = page('task').value;
   enter('lines', '2');
   enter('include', 'Room B\n36');
   enter('avoid', '18:30\n19:00');
   function build() {
+    const original = page('task').value === example;
+    enter('observedDate', original ? 'May 9' : '');
+    page('checks').textContent = 'Two lines · Include Room B and 36 · Avoid 18:30 and 19:00 · ' + (original ? 'Compare May 9' : 'Date unchecked for custom tasks');
     enter('request', page('task').value);
     page('guide').textContent = workspace('selection').textContent;
     page('prompt').value = workspace('output').value;
     page('copy').disabled = !page('prompt').value;
     page('status').textContent = '';
+    check();
   }
   function check() {
     enter('reply', page('answer').value);

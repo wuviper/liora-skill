@@ -327,6 +327,7 @@ def plan(text, host="generic", files=(), kinds=(), caps=(), outputs=()):
         checks.insert(0, "Check the inspection warnings before relying on the affected files.")
     return {"host": host, "status": status, "inputs": inputs, "observations": observations,
             "product": products[0], "products": products, "required_sources": requirements,
+            "stages": suggest.stages(text),
             "guides": suggest.default_router().rank(text),
             "execution": {"preflight": HOSTS[host], "mode": "parallel" if parallel else "sequential",
                           "workers": workers if parallel else []},

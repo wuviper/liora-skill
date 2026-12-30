@@ -1,4 +1,4 @@
-# liora-skill 1.0.1 for project workspaces
+# liora-skill 1.1.0 for project workspaces
 
 Use the standalone `liora-skill.html` for a copy-and-paste workflow without installation. The complete kit includes examples and tests. For direct use, keep the `liora-skill` skill folder intact. Each project archive in the optional platform bundle contains the same skill with a different project path. Downloading an archive alone changes no settings.
 
@@ -18,4 +18,4 @@ For the Grok Build agents window use the shared `.agents/skills/` layout in `cod
 3. If parallel review is supported and approved, check that separate reviewers actually return notes. Otherwise use independent passes in one session.
 4. Ask for an exported artifact only where a suitable creation tool is available. Reopen it and compare against a known target. Missing readers or playback tools should leave explicit gaps.
 
-These archives provide project folder layouts. Live client discovery has not been tested for this release. Discovery and media capabilities can vary by client version, model, project trust and permissions. The helper scripts require Python 3.8 or later. Shell commands in the examples use a POSIX shell. The skill instructions work without a shell.
+These archives provide project folder layouts. Live client discovery has not been tested for this release. Discovery and media capabilities can vary by client version, model, project trust and permissions. The helper scripts require Python 3.8 or later. Local guide selection and planning also need Node.js 18 or later on PATH. The standalone page requires a browser with WebAssembly SIMD. Shell commands in the examples use a POSIX shell. The skill instructions work without a shell.

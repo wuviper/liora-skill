@@ -13,6 +13,19 @@ document.addEventListener('DOMContentLoaded', () => window.addEventListener('loa
   const el = id => document.getElementById(id);
   const prompt = el('prompt').value;
   if (!prompt.includes(el('task').value) || !el('guide').textContent.includes('Writing')) return;
+  el('revision').click();
+  const sample = el('answer').value;
+  if (!el('result').textContent.includes('Facts remain unverified')) return;
+  for (const bad of [sample.replace('36','360'),sample.replace('May 9','not May 9')]) {
+    el('answer').value = bad;
+    el('answer').dispatchEvent(new Event('input'));
+    if (el('result').dataset.ok !== 'no') return;
+  }
+  for (const [value,expected] of [['May 8','no'],['May 9 and May 8','no'],['9 May','yes'],['May 19','no'],['','no']]) {
+    el('answer').value = sample.replace('May 9',value);
+    el('answer').dispatchEvent(new Event('input'));
+    if (el('result').dataset.ok !== expected) return;
+  }
   el('task').value = 'Write a note to the volunteers.';
   el('task').dispatchEvent(new Event('input'));
   if (!el('prompt').value.includes(el('task').value) || el('prompt').value === prompt) return;

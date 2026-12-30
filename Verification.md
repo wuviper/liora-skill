@@ -1,6 +1,8 @@
-# liora-skill 1.0.1 verification
+# liora-skill 1.1.0 verification
 
 These checks cover the files in the complete kit. Use them to verify your copy or investigate an unexpected guide suggestion.
+
+See the [sealed evaluation](BENCHMARK.md) for fresh requests. Local release checks covered 1,378 development requests (the 1,342 below and 36 additional cases) and all 25 built-in examples. All matched at rank one. The additional 36 cases are outside this kit.
 
 ## Guide selection
 
@@ -9,20 +11,22 @@ The local selector ranks up to two guides for each English request. A first-choi
 | Request set | Requests | First choice | Top two |
 | --- | ---: | ---: | ---: |
 | Regression checks | 1,044 | 1,044 | 1,044 |
-| Related variants | 44 | 30 | 37 |
-| Independent general tasks | 144 | 123 | 130 |
-| Independent paired tasks | 110 | 100 | 107 |
+| Related variants | 44 | 44 | 44 |
+| General regression | 144 | 144 | 144 |
+| Paired regression | 110 | 110 | 110 |
 
-The regression inputs were available during development. The other sets were held back until the selector was frozen. The 44 variants target difficult cases. The two independent sets contain 254 synthetic tasks, with 223 first-choice matches and 237 top-two matches. The paired set covers 55 topic pairs with different goals. Results can differ on real requests, especially when several guides apply. Choose a guide manually if the suggestion misses the intended result.
+All 1,342 inputs are development regression cases. The 45 earlier misses informed feature design. This score cannot estimate performance on fresh requests. Historical pilot results describe an earlier public build only.
 
 ## Scope
 
-- The complete kit includes 80 Python tests and 28 planning scenarios. The browser and Python checks compare both ranked choices for all 1,342 requests, including incorrect suggestions.
+- The complete kit includes Python tests and 28 planning scenarios. The browser and Python checks compare both ranked choices for all 1,342 requests.
 - The [sample poster](examples/poster.png) and [schedule](examples/schedule.csv) agree on capacity and disagree on the start time. The reconciliation example deliberately leaves that fact unresolved.
 - The [mixed-file example](examples/mixed-checks.json) covers text, structured data, images, audio, PDF and video. Six checks pass with the default settings. Two additional checks require local media tools. Verify meaning and visual quality separately.
 - The project archives contain the same skill under different folder paths. Testing covered file layouts and local tools. Live client discovery, model behavior and available permissions depend on your environment.
 
 ## Run the checks
+
+Use Node.js 18 or newer on PATH alongside Python for automatic selection. Run the browser harness with Node.js 22 or newer. The local selector includes [model notes and prerequisites](liora-skill/references/selection.md).
 
 Run the commands from the extracted kit. Use Python 3.8 or later. The optional media checks need GStreamer and pdfinfo. Only run external probes on trusted files.
 

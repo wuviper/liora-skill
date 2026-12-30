@@ -1,0 +1,9 @@
+Liora uses the vocabulary, embeddings and first four transformer blocks of
+sentence-transformers/all-MiniLM-L6-v2, licensed under the Apache License 2.0.
+Source https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2
+Revision 1110a243fdf4706b3f48f1d95db1a4f5529b4d41
+Upstream authors include the Hugging Face and Sentence Transformers contributors.
+Changes for Liora include a 64-token context, a custom tokenizer, row-wise int8
+compression, an independently trained pooling head and an offline SIMD runtime.
+The accompanying Apache license covers the upstream components. Liora's own
+code and documentation retain the MIT license and existing credits.

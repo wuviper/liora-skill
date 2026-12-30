@@ -3,7 +3,11 @@
   <img src="liora-skill/assets/liora-skill-for-light.png" width="210" alt="liora-skill">
 </picture>
 
-# Quickstart for liora-skill 1.0.1
+# Quickstart for liora-skill 1.1.0
+
+[Standalone skill](https://github.com/wuviper/liora-skill/releases/download/v1.1.0/liora-skill-1.1.0.zip) · [Complete kit](https://github.com/wuviper/liora-skill/releases/download/v1.1.0/liora-skill-1.1.0-full.zip) · [Project layouts](https://github.com/wuviper/liora-skill/releases/download/v1.1.0/liora-skill-1.1.0-platforms.zip) · [Offline workspace](https://github.com/wuviper/liora-skill/releases/download/v1.1.0/liora-skill-1.1.0.html) · [SHA-256 checksums](https://github.com/wuviper/liora-skill/releases/download/v1.1.0/liora-skill-1.1.0-SHA256.txt)
+
+The offline workspace is about 29 MB and needs a browser with WebAssembly SIMD. For local guide selection and planning, use Python 3.8+ with Node.js 18+ on PATH.
 
 Get an answer you can use, from a short note to a checked set of files. Start with the result you want and any constraints that matter. The instructions and interface are in English.
 
@@ -68,13 +72,13 @@ Use the [media workflow](liora-skill/references/multimodal.md) to choose readers
 
 The page runs locally. Your chosen assistant generates the answer. The assistant you choose receives only what you send there. Remove private details before sharing anything, including terms you asked to exclude. If clipboard access is unavailable, use the selected text in the preview and copy manually.
 
-Auto ranks guides with a small classifier trained on English examples. By default it adds only the first guide. Use **Add a second check** for a different concern. When two clear signals are present, use **Switch to** for the alternative. This sets a manual choice until you select **Auto** again or clear the task. A vague request may get only the core instructions. For long requests the classifier looks at the first 3,072 and last 1,024 UTF-16 code units. Your full task stays in the prompt. Put the desired result near either end.
+Auto ranks guides with a small classifier trained chiefly on English examples with limited multilingual cues. By default it adds only the first guide. Use **Add a second check** for a different concern. When two clear signals are present, use **Switch to** for the alternative. This sets a manual choice until you select **Auto** again or clear the task. A vague request may get only the core instructions. For long requests the classifier looks at the first 3,072 and last 1,024 UTF-16 code units. Your full task stays in the prompt. Put the desired result near either end.
 
 Focused adds a short set of checks for routine tasks. Select **Use the full guide** to see the complete version and keep the same topic. Brief catch-ups keep the original decision, the change and the next confirmation together. Silent storyboards get checks for visible action and the closing frame. Straightforward engineering and test requests can use focused guidance too. Longer requests and certain risks trigger the full guide automatically. To override any suggestion, choose a named guide for its full text or Keep it short for minimal instructions. The preview shows the total prompt word count, including your task. This count differs from model tokens. The page uses a compact version of the core instructions. File checks here cover structure and selected properties. Review the content separately in a suitable reader. The reply checker counts whitespace-separated words and Unicode code points per line. It includes spaces and punctuation. A final line break adds no extra line. Phrases match literally regardless of capitalization. The actual space a printed sign needs also depends on the typeface. Check facts, context and meaning separately.
 
 ## Suggest a guide from the command line
 
-From the extracted kit, run the following command with Python 3.8 or later.
+From the extracted kit, run the following command with Python 3.8 or later and Node.js 18 or later on PATH. The offline page needs only a modern browser with WebAssembly SIMD. Both versions include their own ranking weights. See the [selector notes](liora-skill/references/selection.md) for resource use and limits.
 
 ```sh
 printf '%s' 'Write an email about the video.' | python3 liora-skill/scripts/suggest.py

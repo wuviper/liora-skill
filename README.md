@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://wuviper.github.io/liora-skill/"><strong>Try it online</strong></a> ·
+  <a href="https://wuviper.github.io/liora-skill/"><strong>Public website</strong></a> ·
   <a href="#try-it-in-one-minute">Use any chat</a> ·
   <a href="#use-it-in-your-workspace">Install the skill</a>
 </p>
@@ -64,7 +64,7 @@ These checks cover wording and length. Confirm the time with the organizer befor
 <details>
 <summary><strong>Reproduce the conflict locally with Python</strong></summary>
 
-Download the [complete kit](https://github.com/wuviper/liora-skill/releases/download/v1.0.1/liora-skill-1.0.1-full.zip) and extract it. Run this command from the top folder with Python 3.8 or later.
+Download the complete kit and extract it. Run this command from the top folder with Python 3.8 or later.
 
 ```sh
 python3 -B liora-skill/scripts/reconcile.py examples/S1-notes.json examples/S2-notes.json
@@ -76,9 +76,15 @@ The script compares two prepared [review records](liora-skill/references/reconci
 
 ## Try it in one minute
 
+**[v1.1.0 downloads](https://github.com/wuviper/liora-skill/releases/tag/v1.1.0)**
+
+[Standalone skill](https://github.com/wuviper/liora-skill/releases/download/v1.1.0/liora-skill-1.1.0.zip) · [Complete kit](https://github.com/wuviper/liora-skill/releases/download/v1.1.0/liora-skill-1.1.0-full.zip) · [Project layouts](https://github.com/wuviper/liora-skill/releases/download/v1.1.0/liora-skill-1.1.0-platforms.zip) · [Offline workspace](https://github.com/wuviper/liora-skill/releases/download/v1.1.0/liora-skill-1.1.0.html) · [SHA-256 checksums](https://github.com/wuviper/liora-skill/releases/download/v1.1.0/liora-skill-1.1.0-SHA256.txt)
+
+The offline workspace is about 29 MB and needs a browser with WebAssembly SIMD. For local guide selection and planning, use Python 3.8+ with Node.js 18+ on PATH. See [model requirements](liora-skill/references/selection.md) and [review examples](liora-skill/references/review.md).
+
 You can use Liora with your usual chat. This example needs no installation or attachments.
 
-1. [Open the workspace online](https://wuviper.github.io/liora-skill/workspace.html) or [download the offline workspace](https://github.com/wuviper/liora-skill/releases/download/v1.0.1/liora-skill-1.0.1.html) and open the HTML file in your browser.
+1. [Open the workspace online](https://wuviper.github.io/liora-skill/workspace.html) or download the offline workspace and open the HTML file in your browser.
 2. Paste the request into **Build a prompt**. Leave the guide on **Auto**.
 3. Select **Copy prompt** and send the prompt to your assistant.
 
@@ -92,10 +98,10 @@ The offline page builds English prompts and checks wording and length on your de
 
 ## Use it in your workspace
 
-Install Liora in your project to use it directly in your assistant. Choose one setup method.
+Install Liora in your project to use it directly in your assistant. Choose one setup method. The archives were checked for folder structure only. Verify discovery in your client.
 
-- **Ready-made folders.** Download the [platform layouts](https://github.com/wuviper/liora-skill/releases/download/v1.0.1/liora-skill-1.0.1-platforms.zip) and extract your client's inner archive at the project root.
-- **Manual setup.** Download the [standalone skill](https://github.com/wuviper/liora-skill/releases/download/v1.0.1/liora-skill-1.0.1.zip). Keep the `liora-skill` folder intact and follow the [folder and permission guide](Platforms.md).
+- **Ready-made folders.** Download the platform layouts and extract your client's inner archive at the project root.
+- **Manual setup.** Download the standalone skill. Keep the `liora-skill` folder intact and follow the [folder and permission guide](Platforms.md).
 
 | Assistant | How to start |
 | --- | --- |
@@ -120,6 +126,10 @@ The offline workspace suggests a guide based on your request. Use **Add a second
 
 ## Evidence and contributions
 
-In a [single comparison](BENCHMARK.md), both conditions passed eight text tasks and one image task. The result was a tie.
+On 2,002 sealed synthetic English requests, the first guide matched the assigned label **1,929 times (96.35%)** in v1.1.0 and 1,481 times in v1.0.1. Counting all seven possible near matches as errors leaves 1,922/2,002. This measures guide selection only. Answer quality and live discovery in the four clients were outside the test. [Evaluation details](BENCHMARK.md)
+
+In a [separate v1.0.1 comparison](BENCHMARK.md), both conditions passed eight text tasks and one image task. The result was a tie.
 
 [Contribute](CONTRIBUTING.md) · [Report a problem or request a feature](https://github.com/wuviper/liora-skill/issues/new/choose) · [Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md)
+
+Original work © 2026 wuviper under [MIT](LICENSE). Modified MiniLM components retain their [Apache 2.0 license](liora-skill/LICENSE-encoder.txt) and [attribution](liora-skill/NOTICE-encoder.txt).

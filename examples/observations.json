@@ -1,0 +1,24 @@
+{
+  "required": [
+    "record.pdf",
+    "note.json",
+    "ledger.csv"
+  ],
+  "observations": [
+    {
+      "source": "record.pdf",
+      "value": "1.257 kg",
+      "locator": "Page 1, last line"
+    },
+    {
+      "source": "note.json",
+      "value": "1.257 kg",
+      "locator": "observation"
+    },
+    {
+      "source": "ledger.csv",
+      "value": "1267 g",
+      "locator": "Row 2"
+    }
+  ]
+}

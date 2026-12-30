@@ -163,6 +163,8 @@ try {
      if($('sampleText').textContent!==q||input.value)throw Error("preview");
      $('useCase').click();
      if(input.value!==q||$('guide').value!==g||!output.value.includes(guides[g])||!output.value.endsWith(q)||$('scenarios').open||save.disabled)throw Error('failed '+k);
+     $('guide').value='auto';$('guide').onchange();
+     if(rankGuides(q)[0]!==g || !$('selection').textContent.startsWith('Guide included: '+guideNames.get(g)))throw Error('Auto guide mismatch '+k);
      found.add(q)
    }
    input.value='personal task';input.oninput();const before=output.value;

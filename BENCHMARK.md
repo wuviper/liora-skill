@@ -1,4 +1,10 @@
-# Same requests, two conditions
+# Guide selection in v1.1.0
+
+On 2,002 sealed synthetic English requests, the first guide matched the assigned label **1,929 times (96.35%)** in v1.1.0 and 1,481 times in v1.0.1. Counting all seven possible near matches as errors leaves 1,922/2,002. This measures guide selection only. Answer quality and live discovery in the four clients were outside the test.
+
+Three sessions from the same model family wrote 660, 660 and 682 requests across eleven guides. The selector was frozen before evaluation. Each shuffled request was scored individually. The 73 misses include three empty selections. Screening found no exact normalized overlap with checked prior requests, but shared ideas remain possible. The upstream pretraining data was not audited. The [development regressions](Verification.md) were scored separately.
+
+## Earlier answer pilot · Same requests, two conditions
 
 **The pilot ended in a tie.** On 30 December 2026 a separate, blinded GPT-6.3 Astra session judged both conditions to meet both criteria on all eight English text tasks and the separate image task. A single run on short examples cannot establish a quality advantage.
 

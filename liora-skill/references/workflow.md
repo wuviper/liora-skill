@@ -1,6 +1,6 @@
 # Plan a task with the tools actually available
 
-Pass a short English request on standard input. Run these commands from the folder containing `scripts`. The planner reads local file structure without external probes. It never calls a service, dispatches workers or produces the requested artifact.
+Pass a short English request on standard input. For automatic ranking keep Node.js 18 or newer on PATH alongside Python. Run these commands from the folder containing `scripts`. The planner reads local file structure without external probes. It never calls a service, dispatches workers or produces the requested artifact.
 
 ## Identify available capabilities
 
