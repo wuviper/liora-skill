@@ -14,7 +14,8 @@
 </p>
 
 <p align="center">
-  <a href="#try-it-in-one-minute"><strong>Try it with any chat</strong></a> ·
+  <a href="https://wuviper.github.io/liora-skill/"><strong>Try it online</strong></a> ·
+  <a href="#try-it-in-one-minute">Use any chat</a> ·
   <a href="#use-it-in-your-workspace">Install the skill</a>
 </p>
 
@@ -77,7 +78,7 @@ The script compares two prepared [review records](liora-skill/references/reconci
 
 You can use Liora with your usual chat. This example needs no installation or attachments.
 
-1. [Download the offline workspace](https://github.com/wuviper/liora-skill/releases/download/v1.0.1/liora-skill-1.0.1.html) and open the HTML file in your browser.
+1. [Open the workspace online](https://wuviper.github.io/liora-skill/workspace.html) or [download the offline workspace](https://github.com/wuviper/liora-skill/releases/download/v1.0.1/liora-skill-1.0.1.html) and open the HTML file in your browser.
 2. Paste the request into **Build a prompt**. Leave the guide on **Auto**.
 3. Select **Copy prompt** and send the prompt to your assistant.
 
